@@ -941,12 +941,22 @@ function studioStart() {
     S.student = r.student; S.student.group = S.student.group || (r.student.guest ? 'Mehmon' : ''); S.code = 'sess:' + r.sess; S.boot = { content: [], groups: {}, ai: true }; S.results = [];
     if (t.ac) { S.codes[t.item] = t.ac; if (t.full) S.codes[t.full] = t.ac; }
     return call('getItem', { studentId: S.student.id, code: S.code, itemId: t.item, accessCode: t.full ? '' : (t.ac || ''), viaFull: t.full || '' });
-  }).then(function (r) { var it = r.item; it.skill = it.skill || it.section; startSpeaking(it, { viaFull: t.full || '' }); })
+  }).then(function (r) { var it = r.item; it.skill = it.skill || it.section; S.skItem = it; startSpeaking(it, { viaFull: t.full || '' }); })
     .catch(function (e) { app.innerHTML = '<div class="center"><div style="font-size:40px">⚠️</div><b>Speaking ochilmadi</b><div class="muted" style="max-width:460px">' + esc(e.message) + '</div><div class="muted small">Platformaga qaytib, speaking\'ni qayta oching.</div></div>'; });
 }
 function studioEnd() {
-  app.innerHTML = '<div class="center"><div style="font-size:46px">✅</div><h2 style="margin:0">Speaking yuborildi</h2><div class="muted" style="max-width:460px">Natija platformaga saqlandi. Bu oynani yopib, platformaga qayting — natija «Natijalarim» bo\'limida.</div><button class="btn" id="sx">Oynani yopish</button></div>';
+  if (S.exam && S.exam.stream) try { S.exam.stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
+  S.exam = null; exitFull();
+  var done = !!S.skDone;
+  app.innerHTML = '<div class="center"><div style="font-size:46px">' + (done ? '✅' : '⏸') + '</div><h2 style="margin:0">' + (done ? 'Speaking yuborildi' : 'Speaking to\'xtatildi') + '</h2>' +
+    '<div class="muted" style="max-width:480px">' + (done ? 'Natija platformaga saqlandi. Bu oynani yopib, platformaga qayting — natija «Natijalarim» bo\'limida.' : 'Javoblar yuborilmadi. Qaytadan boshlashingiz yoki oynani yopib, platformaga qaytishingiz mumkin.') + '</div>' +
+    '<div class="row" style="justify-content:center">' + (done ? '' : '<button class="btn" id="sr">↻ Qaytadan boshlash</button>') + '<button class="btn ' + (done ? '' : 'ghost') + '" id="sx">Oynani yopish va platformaga qaytish</button></div>' +
+    '<div class="muted small">Oyna yopilmasa — brauzer yuqorisidagi platforma tabiga o\'ting.</div></div>';
   $('#sx').onclick = function () { window.close(); };
+  var sr = $('#sr'); if (sr) sr.onclick = function () {
+    loading('Speaking tayyorlanmoqda…');
+    call('getItem', { studentId: S.student.id, code: S.code, itemId: S.skItem.id, accessCode: SK.full ? '' : (SK.ac || ''), viaFull: SK.full || '' }).then(function (r) { var it = r.item; it.skill = it.skill || it.section; startSpeaking(it, { viaFull: SK.full || '' }); }).catch(function (e) { fail(e); studioEnd(); });
+  };
 }
 function studioUrl(u) { u = String(u || ''); return /\.html?(#.*)?$/i.test(u) ? u.replace(/[^\/]*\.html?(#.*)?$/i, 'speak.html') : u.replace(/#.*$/, '').replace(/\/?$/, '/') + 'speak.html'; }
 function speakStudioOffer(item, opts) {
@@ -2297,7 +2307,7 @@ function startSpeaking(item, opts) {
   ex.submitNow = function (cheat, reason) { finishSpeaking(cheat, reason); };
   app.innerHTML = examHeader(item, '<button class="btn ghost sm" id="bk" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3)">Ortga</button>') + '<div class="sp-stage"><div class="card sp-card"><div class="ic k-speaking" style="width:56px;height:56px;font-size:18px;margin:0 auto">S</div><h2 style="margin:14px 0 6px">' + esc(item.title) + '</h2><p class="muted">Mikrofonni tekshiramiz. Har bir savolga rasmiy vaqt beriladi, signal (beep) dan keyin gapira boshlang.</p><div id="micst" class="muted small" style="margin:10px 0"></div><button class="btn" id="mic">Mikrofonni yoqish va boshlash</button><div style="margin-top:12px"><button class="btn ghost sm" id="nomic">Mikrofonsiz (faqat vaqt bilan) mashq</button></div></div></div>';
   ex.pausedGuard = true;
-  $('#bk').onclick = function () { stopRec(true); S.exam = null; go(S.view); };
+  $('#bk').onclick = function () { if (SK && ex.si >= 0) return confirmBox('Speaking to\'xtatilsinmi?', 'Yozilgan javoblar yuborilmaydi.', 'To\'xtatish', true).then(function (ok) { if (ok) { stopRec(true); studioEnd(); } }); stopRec(true); S.exam = null; go(S.view); };
   $('#nomic').onclick = function () { ex.mic = false; beginSpeaking(); };
   $('#mic').onclick = function () {
     var st = $('#micst'); st.textContent = 'Ruxsat so\'ralmoqda…';
@@ -2330,7 +2340,19 @@ function renderStep() {
   if (st.t === 'intro') body = '<span class="badge">' + esc(p.title) + '</span><p class="muted" style="font-size:16px;margin:14px 0">' + esc(p.instructions || '') + '</p>' + (p.together ? stepQuestionsHtml(p, -1) : '') + '<button class="btn" id="go2">' + (isMock ? 'Boshlash (5 s)' : 'Boshlash') + '</button>';
   else body = '<span class="badge">' + esc(p.title) + (st.qi >= 0 ? ' · ' + (st.qi + 1) + '/' + p.questions.length : '') + '</span>' + stepQuestionsHtml(p, st.t === 'rec' || st.qi >= 0 ? st.qi : -1) + ringSp(st.secs, st.secs, st.t === 'prep' ? 'Tayyorlaning' : 'Gapiring') +
     '<div class="small" style="font-weight:600;min-height:20px" id="sts">' + (st.t === 'rec' ? (ex.mic ? '<span class="rec-dot"></span>Yozilmoqda' : 'Mikrofonsiz rejim — ovoz chiqarib gapiring') : 'Tayyorgarlik vaqti') + '</div><div class="row" style="justify-content:center;margin-top:12px"><button class="btn ghost sm" id="skip">' + (st.t === 'prep' ? 'Tayyorman — boshlash' : 'Javobni tugatish') + '</button></div><div id="pb2"></div>';
-  app.innerHTML = examHeader(it, '<span style="font-size:13px;color:#c7cdf0">' + (ex.si + 1) + '/' + ex.steps.length + '</span>') + '<div class="sp-stage">' + dots + '<div class="card sp-card">' + body + '</div></div>';
+  app.innerHTML = examHeader(it, '<span style="font-size:13px;color:#c7cdf0">' + (ex.si + 1) + '/' + ex.steps.length + '</span><button class="btn ghost sm" id="sp-quit" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3)">' + (it.kind === 'mock' ? 'Yakunlash' : '✕ To\'xtatish') + '</button>') + '<div class="sp-stage">' + dots + '<div class="card sp-card">' + body + '</div></div>';
+  $('#sp-quit').onclick = function () {
+    ex.pausedGuard = true;
+    var mock = it.kind === 'mock';
+    confirmBox(mock ? 'Speaking yakunlansinmi?' : 'Mashq to\'xtatilsinmi?', mock ? 'Shu paytgacha yozilgan javoblar yuboriladi, qolgan savollar bo\'sh qoladi.' : 'Yozilgan javoblar yuborilmaydi.', mock ? 'Yakunlash va yuborish' : 'To\'xtatish', !mock).then(function (ok) {
+      ex.pausedGuard = false; if (!ok || S.exam !== ex) return;
+      if (mock) return finishSpeaking(false);
+      clearInterval(ex.cd); stopRec(true); try { speechSynthesis.cancel(); } catch (e) {}
+      if (ex.stream) ex.stream.getTracks().forEach(function (t) { t.stop(); });
+      if (SK) return studioEnd();
+      S.exam = null; exitFull(); go(S.view);
+    });
+  };
   if (st.t === 'intro') {
     var go2 = function () { clearTimeout(ex.auto); nextStep(); };
     $('#go2').onclick = go2; if (isMock) ex.auto = setTimeout(go2, 5000);
@@ -2402,7 +2424,7 @@ function submitPayload(ex, cheat) { var o = ex.opts || {}; return { studentId: S
 function sendResult(ex, cheat, reason) {
   var payload = submitPayload(ex, cheat), tries = 0, dur = payload.durationSec;
   (function send() {
-    call('submit', payload).then(function (r) { r.answersEcho = ex.answers; S.exam = null; badgeToast(r.badges); loadProf(); return loadMyResults().catch(function () {}).then(function () { if (S.full) { S.full.done.push({ item: ex.item, grade: r.grade }); S.full.i++; return fullStep(); } renderResult(ex.item, r, dur, cheat, reason); }); })
+    call('submit', payload).then(function (r) { if (SK) S.skDone = true; r.answersEcho = ex.answers; S.exam = null; badgeToast(r.badges); loadProf(); return loadMyResults().catch(function () {}).then(function () { if (S.full) { S.full.done.push({ item: ex.item, grade: r.grade }); S.full.i++; return fullStep(); } renderResult(ex.item, r, dur, cheat, reason); }); })
       .catch(function (e) { if (++tries < 3) return setTimeout(send, 1500); app.innerHTML = '<div class="center"><b>Natija yuborilmadi</b><div class="muted">' + esc(e.message) + '</div><button class="btn" id="rs">Qayta yuborish</button></div>'; $('#rs').onclick = function () { tries = 0; loading('Natija saqlanmoqda…'); send(); }; });
   })();
 }
