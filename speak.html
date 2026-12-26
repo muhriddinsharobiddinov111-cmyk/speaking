@@ -439,6 +439,39 @@ html[data-theme="dark"] .kring::before{background:#121524}
 .srch-in input{border:0;background:transparent;outline:none;font-size:17px;color:var(--ink)}
 .srch-chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .srch-res{max-height:62vh;overflow:auto;padding:2px}
+.dots{display:flex;gap:6px;flex-wrap:wrap}.dots i{width:28px;height:6px;border-radius:99px;background:var(--soft)}.dots i.cur{background:linear-gradient(90deg,var(--neon),var(--neon2))}.dots i.ok{background:#16a34a}.dots i.bad{background:#e11d48}
+.dr-card{max-width:760px}.dr-start{max-width:760px}
+.dr-play{width:84px;height:84px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;margin:6px auto 8px;background:linear-gradient(135deg,var(--neon),var(--neon2));color:#fff;font-size:30px;box-shadow:0 14px 34px -12px var(--neon)}.dr-play:disabled{opacity:.45;cursor:default}
+.dr-card .muted.small#dc-pl{text-align:center}
+.dr-in{margin-top:14px;font-size:18px;padding:14px 16px}
+.dr-fb{margin-top:14px;padding:14px 16px;border-radius:14px;border:1px solid var(--glass-b);background:var(--soft2)}.dr-fb.ok{border-color:rgba(22,163,74,.5)}.dr-fb.bad{border-color:rgba(225,29,72,.5)}
+.dr-diff{margin-top:6px;line-height:2;font-size:16px}.dr-diff .w{padding:2px 6px;border-radius:6px}.dr-diff .ok{background:rgba(22,163,74,.15);color:#16a34a}.dr-diff .miss{background:rgba(225,29,72,.12);color:#e11d48;text-decoration:underline dotted}.dr-diff .extra{text-decoration:line-through;opacity:.55}
+.sr-lv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.sr-lv button{padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--soft);color:inherit;cursor:pointer;text-align:left;font:inherit}.sr-lv button.on{border-color:var(--neon);box-shadow:0 0 0 2px color-mix(in srgb,var(--neon) 35%,transparent)}.sr-lv b{font-size:18px;display:block}
+.sr-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px}.sr-t{padding:12px 6px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:inherit;cursor:pointer;text-align:center;font:inherit}.sr-t b{display:block;font-size:16px}.sr-t.done{border-color:#16a34a}.sr-t .small{font-size:11px}
+.sr-top{position:sticky;top:0;z-index:5;padding:12px 0;background:var(--bg)}.sr-bar{height:8px;border-radius:99px;background:var(--soft);overflow:hidden;margin-top:8px}.sr-bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--neon),var(--neon2));transition:width 1s linear}.sr-bar.warn i{background:#e11d48}
+.sr-text{max-width:760px;font-size:18px;line-height:1.75;user-select:none;-webkit-user-select:none;transition:filter .5s,opacity .5s}.sr-text p{margin:0 0 14px}.sr-text.gone{filter:blur(9px);opacity:.25;pointer-events:none}.sr-sec{font-family:var(--font-d);font-size:30px;font-weight:700}.sr-sec.warn{color:#e11d48}
+.sr-cd{display:flex;align-items:center;justify-content:center;min-height:300px;font-family:var(--font-d);font-size:110px;font-weight:700;background:linear-gradient(90deg,var(--neon),var(--neon2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sr-q{max-width:760px;margin-bottom:12px}.sr-q .eh-opts{display:grid;gap:8px;margin-top:10px}.sr-q .opt{text-align:left}.sr-hl{background:color-mix(in srgb,#facc15 40%,transparent);border-radius:4px;padding:0 2px}
+.sr-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin-top:12px}.sr-stats .card{padding:14px;text-align:center}.sr-stats b{font-family:var(--font-d);font-size:26px;display:block}
+@media(max-width:700px){.sr-grid{grid-template-columns:repeat(5,1fr)}.sr-text{font-size:16px}.tiles4{grid-template-columns:1fr 1fr!important}}
+.tiles4{grid-template-columns:repeat(4,minmax(0,1fr))}.chip.on .muted{color:inherit;opacity:.85}
+.dr-sum{display:flex;align-items:center;gap:22px;max-width:760px}.dr-big{font-family:var(--font-d);font-size:64px;font-weight:700;line-height:1}.dr-big span{font-size:26px;color:var(--muted)}
+.eh-mode{cursor:pointer;transition:transform .2s}.eh-mode:hover{transform:translateY(-2px);box-shadow:var(--shadow-h)}
+.eh-sent{line-height:2.4;font-size:18px}.eh-w{border:1px solid var(--glass-b);background:var(--soft2);color:var(--ink);padding:4px 10px;border-radius:10px;cursor:pointer;font:inherit}.eh-w:hover{border-color:var(--neon)}.eh-w.bad{background:rgba(225,29,72,.15);border-color:#e11d48;color:#e11d48}.eh-w.miss{background:rgba(148,163,184,.2);text-decoration:line-through}
+.eh-opts{display:grid;gap:8px;margin-top:14px}.opt.right{border-color:#16a34a!important;background:rgba(22,163,74,.14)!important}.opt.wrong{border-color:#e11d48!important;background:rgba(225,29,72,.12)!important}.opt.dim{opacity:.55}
+.lg-orb{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;flex:none;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.45),transparent 50%),var(--lgc,#b45309);box-shadow:0 10px 24px -10px var(--lgc,#b45309)}
+.lg0{--lgc:#b45309}.lg1{--lgc:#64748b}.lg2{--lgc:#d97706}.lg3{--lgc:#06b6d4}
+.hx-lg{cursor:pointer;color:inherit;font:inherit;width:100%}.hx-lg:hover{border-color:color-mix(in srgb,var(--neon) 45%,transparent)}
+.lg-hero{border-color:color-mix(in srgb,var(--lc) 45%,var(--glass-b))}
+.lg-ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.lg-step{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px;border-radius:16px;border:1px solid var(--glass-b);opacity:.55}.lg-step.past{opacity:.8}.lg-step.on{opacity:1;border-color:var(--lc);background:color-mix(in srgb,var(--lc) 14%,transparent);box-shadow:0 0 0 4px color-mix(in srgb,var(--lc) 12%,transparent)}
+.lg-move{margin-top:12px;padding:10px 14px;border-radius:12px;background:var(--soft2);border:1px solid var(--glass-b)}
+.lg-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}.lg-list li{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;border:1px solid transparent}.lg-list li.me{border-color:var(--neon);background:color-mix(in srgb,var(--neon) 12%,transparent)}
+.lg-list li.up .lg-rk{background:#16a34a;color:#fff}.lg-list li.down .lg-rk{background:#e11d48;color:#fff}.lg-rk{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-family:var(--font-m);font-size:12px;font-weight:700;background:var(--soft)}
+.lg-xp{font-family:var(--font-m);font-weight:700}.lg-cut{justify-content:center;font-family:var(--font-m);font-size:11px;letter-spacing:.08em;padding:2px!important}.lg-cut.up{color:#16a34a}.lg-cut.down{color:#e11d48}
+.lg-how{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}.lg-how li{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border-radius:10px;background:var(--soft2)}.lg-how b{font-family:var(--font-m);color:#16a34a}
+.cert-cta{display:flex;align-items:center;gap:12px;margin-bottom:12px;border-color:rgba(251,191,36,.5)}
+.tiles3{grid-template-columns:repeat(3,minmax(0,1fr))}.ic.plain.big{font-size:26px;width:auto;height:auto;background:none}
+@media(max-width:700px){.tiles3{grid-template-columns:1fr}.lg-ladder{grid-template-columns:repeat(2,1fr)}}
 html.studio .side,html.studio .mtop{display:none!important}html.studio .layout{grid-template-columns:1fr}
 .reco{border-color:color-mix(in srgb,var(--neon) 35%,var(--glass-b))}
 .reco-row{padding:14px 0;border-top:1px solid var(--glass-b);margin-top:12px}.reco-row:first-of-type{border-top:0}
@@ -569,7 +602,7 @@ var Demo = (function () {
   function liveOkD(d, p, st) {
     var L = (d.live || []).filter(function (x) { return x.id === p.liveId; })[0], now = Date.now();
     if (!L || !L.active) throw new Error('Jonli mock topilmadi yoki to\'xtatilgan.');
-    if (L.groups.length && L.groups.indexOf(st.group) < 0) throw new Error('Bu jonli mock sizning guruhingiz uchun emas.');
+    if (!L.olymp && L.groups.length && L.groups.indexOf(st.group) < 0) throw new Error('Bu jonli mock sizning guruhingiz uchun emas.');
     if (now < L.startAt - 5000) throw new Error('Jonli mock hali boshlanmadi.');
     if ((d.liveRes || []).some(function (x) { return x.liveId === L.id && x.studentId === st.id; })) throw new Error('Siz bu jonli mockni allaqachon topshirgansiz.');
     return find(d, L.itemId);
@@ -629,14 +662,16 @@ var Demo = (function () {
   function dToday() { var t = new Date(Date.now() + 5 * 3600e3); return t.toISOString().slice(0, 10); }
   function dShift(dd, n) { var t = new Date(dd + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); }
   function pfPub(id) { var o = pfRaw(id), l = lvlOf(o.xp), t = dToday(), alive = o.lastDay === t || o.lastDay === dShift(t, -1);
-    return { avatar: o.avatar, xp: o.xp, wins: o.wins, games: o.games, level: l.level, from: l.from, next: l.next, nextLevel: l.nextLevel, streak: alive ? o.streak : 0, best: o.best, activeToday: o.lastDay === t, badges: o.badges, stats: o.stats, dailyDone: (o.stats.dailyDay || '') === t, cardsDue: o.cards.filter(function (c) { return c.d <= t; }).length, cardsTotal: o.cards.length }; }
+    return { avatar: o.avatar, xp: o.xp, wins: o.wins, games: o.games, level: l.level, from: l.from, next: l.next, nextLevel: l.nextLevel, streak: alive ? o.streak : 0, best: o.best, activeToday: o.lastDay === t, badges: o.badges, stats: o.stats, league: o.stats.lg || 0, wkXp: o.stats.wk && o.stats.wk.w === wkKeyD() ? o.stats.wk.xp : 0, dailyDone: (o.stats.dailyDay || '') === t, cardsDue: o.cards.filter(function (c) { return c.d <= t; }).length, cardsTotal: o.cards.length }; }
   function touchD(o) { var t = dToday(); if (o.lastDay === t) return; o.streak = o.lastDay === dShift(t, -1) ? o.streak + 1 : 1; o.best = Math.max(o.best, o.streak); o.lastDay = t; o.stats.days = (o.stats.days || 0) + 1; }
   function awardD(o) { var st2 = o.stats, lv = lvlOf(o.xp).level, t = dToday(), give = function (k, ok) { if (ok && !o.badges[k]) o.badges[k] = t; };
     give('first_win', o.wins >= 1); give('wins10', o.wins >= 10); give('wins50', o.wins >= 50); give('streak3', o.best >= 3); give('streak7', o.best >= 7); give('streak30', o.best >= 30);
     give('mock1', (st2.mocks || 0) >= 1); give('mock10', (st2.mocks || 0) >= 10); give('practice25', (st2.practice || 0) >= 25); give('daily7', (st2.daily || 0) >= 7); give('daily30', (st2.daily || 0) >= 30);
     give('lvB1', ['B1', 'B2', 'C1'].indexOf(lv) >= 0); give('lvB2', ['B2', 'C1'].indexOf(lv) >= 0); give('lvC1', lv === 'C1'); give('photo', !!o.avatar); }
   function pfEdit(id, name, fn) { var o = pfRaw(id), had = Object.keys(o.badges); fn(o); awardD(o); if (name) o.name = name; btK('pf_' + id, o); o.newBadges = Object.keys(o.badges).filter(function (k) { return had.indexOf(k) < 0; }); return o; }
-  function btXpD(uid, name, xp, win, wrong) { if (uid === 'BOT') return; pfEdit(uid, name, function (o) { o.xp += xp; o.games += 1; if (win) o.wins += 1; touchD(o); o.stats.battles = (o.stats.battles || 0) + 1; addCardsD(o, wrong || []); }); }
+  function wkKeyD() { var t = dToday(), dw = (new Date(t + 'T00:00:00Z').getUTCDay() + 6) % 7; return dShift(t, -dw); }
+  function gainD(o, n, capped) { if (capped) { var t = dToday(), c = o.stats.xpCap || {}; if (c.d !== t) c = { d: t, n: 0 }; n = Math.max(0, Math.min(n, 15 - c.n)); c.n += n; o.stats.xpCap = c; } if (!n) return 0; o.xp += n; var w = wkKeyD(), wk = o.stats.wk || {}; if (wk.w !== w) wk = { w: w, xp: 0 }; wk.xp += n; o.stats.wk = wk; return n; }
+  function btXpD(uid, name, xp, win, wrong) { if (uid === 'BOT') return; pfEdit(uid, name, function (o) { gainD(o, xp, false); o.games += 1; if (win) o.wins += 1; touchD(o); o.stats.battles = (o.stats.battles || 0) + 1; addCardsD(o, wrong || []); }); }
   function btWrongD(g, side) { var r = side === 'a' ? g.ra : g.rb; return g.qs.filter(function (q, i) { return !(r[i] && r[i].ok); }); }
   function seededD(str) { var h = 1779033703 ^ str.length; for (var i = 0; i < str.length; i++) { h = Math.imul(h ^ str.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; } return function () { h = Math.imul(h ^ (h >>> 16), 2246822507); h = Math.imul(h ^ (h >>> 13), 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; }; }
   function dailyQsD(d, day) { var rnd = seededD('mfa-daily-' + day), qs = [];
@@ -807,7 +842,7 @@ var Demo = (function () {
         st = auth(d, p.studentId, p.code); var dq2 = dailyQsD(d, dToday()), an = p.answers || [], first = false;
         var rv = dq2.map(function (q, i) { var gv2 = an[i] === undefined ? '' : String(an[i]), ok5 = q.t === 'mcq' ? (gv2 !== '' && Number(gv2) === q.ans) : (!!gv2 && String(q.ans).split('|').some(function (a2) { return norm(a2) === norm(gv2); })); return { ok: ok5, given: q.t === 'mcq' ? (q.o[Number(gv2)] || '') : gv2, correct: btShown(q) }; });
         var rt = rv.filter(function (x) { return x.ok; }).length;
-        var po = pfEdit(st.id, st.firstName + ' ' + st.lastName, function (o) { touchD(o); if (o.stats.dailyDay !== dToday()) { first = true; o.stats.dailyDay = dToday(); o.stats.daily = (o.stats.daily || 0) + 1; o.xp += 2; o.stats.dailyLast = { right: rt, total: dq2.length }; } addCardsD(o, dq2.filter(function (q, i) { return !rv[i].ok; })); });
+        var po = pfEdit(st.id, st.firstName + ' ' + st.lastName, function (o) { touchD(o); if (o.stats.dailyDay !== dToday()) { first = true; o.stats.dailyDay = dToday(); o.stats.daily = (o.stats.daily || 0) + 1; gainD(o, 2, false); o.stats.dailyLast = { right: rt, total: dq2.length }; } addCardsD(o, dq2.filter(function (q, i) { return !rv[i].ok; })); });
         return { right: rt, total: dq2.length, review: rv, xp: first ? 2 : 0, again: !first, badges: po.newBadges, profile: pfPub(st.id) };
       case 'setAvatar':
         st = auth(d, p.studentId, p.code); var im = String(p.image || '');
@@ -819,13 +854,20 @@ var Demo = (function () {
         for (var ki = 0; ki < localStorage.length; ki++) { var kk = localStorage.key(ki); if (kk.indexOf('mfa_bt_pf_') === 0) { var pv = store(kk); if (pv && pv.avatar) lst.push({ id: kk.slice(10), name: pv.name || kk.slice(10), avatar: pv.avatar, level: lvlOf(pv.xp).level }); } }
         return { list: lst };
       case 'liveNow':
-        st = auth(d, p.studentId, p.code); if (st.guest) return { list: [] }; var nw = Date.now();
-        return { serverNow: nw, list: (d.live || []).filter(function (L) { return L.active && nw < L.startAt + L.minutes * 60000 + 1800000 && (!L.groups.length || L.groups.indexOf(st.group) >= 0); }).map(function (L) { return { id: L.id, itemId: L.itemId, title: L.title, startAt: L.startAt, minutes: L.minutes, done: (d.liveRes || []).some(function (x) { return x.liveId === L.id && x.studentId === st.id; }) }; }) };
+        st = auth(d, p.studentId, p.code); var nw = Date.now();
+        return { serverNow: nw, list: (d.live || []).filter(function (L) { return L.active && nw < L.startAt + L.minutes * 60000 + 1800000 && (L.olymp || (!st.guest && (!L.groups.length || L.groups.indexOf(st.group) >= 0))); }).map(function (L) { return { id: L.id, itemId: L.itemId, title: L.title, startAt: L.startAt, minutes: L.minutes, olymp: !!L.olymp, done: (d.liveRes || []).some(function (x) { return x.liveId === L.id && x.studentId === st.id; }) }; }) };
       case 'liveBoard': case 'adminLiveBoard':
         var L2 = (d.live || []).filter(function (x) { return x.id === p.liveId; })[0]; if (!L2) throw new Error('Jonli mock topilmadi.');
-        return { title: L2.title, rows: (d.liveRes || []).filter(function (x) { return x.liveId === p.liveId; }).map(function (x) { return { name: x.name, group: x.group, correct: x.correct, total: x.total, score75: x.score75, sec: x.sec, studentId: x.studentId }; }).sort(function (a2, b2) { return b2.correct - a2.correct || a2.sec - b2.sec; }) };
+        return { title: L2.title, olymp: !!L2.olymp, startAt: L2.startAt, rows: (d.liveRes || []).filter(function (x) { return x.liveId === p.liveId; }).map(function (x) { return { name: x.name, group: x.group, correct: x.correct, total: x.total, score75: x.score75, sec: x.sec, studentId: x.studentId }; }).sort(function (a2, b2) { return b2.correct - a2.correct || a2.sec - b2.sec; }) };
       case 'adminLiveList': adm(d, p.pw); return { serverNow: Date.now(), list: (d.live || []).slice().reverse().map(function (L) { var o = JSON.parse(JSON.stringify(L)); o.endAt = L.startAt + L.minutes * 60000 + 1800000; o.count = (d.liveRes || []).filter(function (x) { return x.liveId === L.id; }).length; return o; }) };
-      case 'adminLiveCreate': adm(d, p.pw); var it8 = find(d, p.itemId); if (!it8 || it8.kind !== 'mock') throw new Error('Jonli rejim uchun mock tanlang.'); d.live = d.live || []; var lid = 'L' + Math.random().toString(36).slice(2, 9); d.live.push({ id: lid, itemId: it8.id, title: it8.title, groups: p.groups || [], startAt: Number(p.startAt) || Date.now(), minutes: Number(p.minutes) || it8.minutes || 60, active: true }); save(d); return { id: lid };
+      case 'adminLiveCreate': adm(d, p.pw); var it8 = find(d, p.itemId); if (!it8 || it8.kind !== 'mock') throw new Error('Jonli rejim uchun mock tanlang.'); d.live = d.live || []; var lid = 'L' + Math.random().toString(36).slice(2, 9); d.live.push({ id: lid, itemId: it8.id, title: it8.title, groups: p.groups || [], startAt: Number(p.startAt) || Date.now(), minutes: Number(p.minutes) || it8.minutes || 60, active: true, olymp: !!p.olymp }); save(d); return { id: lid };
+      case 'adminLiveAnnounce': adm(d, p.pw); var n9 = (d.liveRes || []).filter(function (x) { return x.liveId === p.liveId; }).length; if (!n9) throw new Error('Hali natija yo\'q.'); return { ok: true, sent: Math.min(10, n9) };
+      case 'drillDone': st = auth(d, p.studentId, p.code); var xpg = 0, dd9 = pfEdit(st.id, st.firstName + ' ' + st.lastName, function (o) { touchD(o); var kd = p.kind === 'err' || p.kind === 'speed' ? p.kind : 'dict'; o.stats[kd] = (o.stats[kd] || 0) + 1; xpg = gainD(o, (Number(p.right) || 0) >= Math.ceil((Number(p.total) || 1) * 0.6) ? 2 : 1, true); }); return { xp: xpg, badges: dd9.newBadges || [], profile: pfPub(st.id) };
+      case 'myMistakes': st = auth(d, p.studentId, p.code); var seen9 = {}, ml = []; d.results.filter(function (r) { return r.studentId === st.id && r.ai; }).reverse().forEach(function (r) { (r.ai.tasks || []).forEach(function (t) { (t.mistakes || []).forEach(function (m) { var k = String(m.wrong || '').toLowerCase(); if (!k || seen9[k] || ml.length >= 40) return; seen9[k] = 1; ml.push({ wrong: m.wrong, right: m.right, why: m.why || '' }); }); }); }); return { list: ml };
+      case 'league': st = auth(d, p.studentId, p.code); var me9 = pfRaw(st.id), lg9 = me9.stats.lg || 0, wk9 = wkKeyD(); var mx9 = me9.stats.wk && me9.stats.wk.w === wk9 ? me9.stats.wk.xp : 0, all9 = mx9 > 0 ? [{ id: st.id, name: st.firstName + ' ' + st.lastName, avatar: me9.avatar || '', level: lvlOf(me9.xp).level, xp: mx9 }] : [];
+        [['Jasur T.', 14], ['Madina R.', 9], ['Bekzod A.', 6], ['Dilnoza K.', 3], ['Sardor M.', 1]].forEach(function (b, i) { all9.push({ id: 'demo' + i, name: b[0], avatar: '', level: 'B1', xp: b[1] }); });
+        all9.sort(function (a, b) { return b.xp - a.xp; }); var rk9 = 0; all9.forEach(function (x, i) { if (x.id === st.id) rk9 = i + 1; }); var n10 = all9.length;
+        return { league: lg9, name: ['Bronza', 'Kumush', 'Oltin', 'Olmos'][lg9], leagues: ['Bronza', 'Kumush', 'Oltin', 'Olmos'], list: all9, me: { id: st.id, rank: rk9, xp: me9.stats.wk && me9.stats.wk.w === wk9 ? me9.stats.wk.xp : 0 }, total: n10, up: lg9 < 3 ? Math.max(1, Math.floor(n10 * 0.2)) : 0, down: lg9 > 0 ? Math.floor(n10 * 0.2) : 0, endsAt: new Date(dShift(wk9, 7) + 'T00:00:00+05:00').getTime(), serverNow: Date.now(), lastMove: me9.stats.lgMove || null };
       case 'adminLiveStop': adm(d, p.pw); (d.live || []).forEach(function (L) { if (L.id === p.id) L.active = false; }); save(d); return { ok: true };
       case 'tourNow': case 'adminTourList':
         var grpOf = {}; d.students.forEach(function (s0) { grpOf[s0.id] = s0.group; });
@@ -1090,7 +1132,7 @@ var MENU = [
   ['', [['home', 'home', 'Bosh sahifa']]],
   ['Mock testlar', [['mock:full', 'full', 'Full Mock'], ['mock:listening', 'listening', 'Listening'], ['mock:reading', 'reading', 'Reading'], ['mock:writing', 'writing', 'Writing'], ['mock:speaking', 'speaking', 'Speaking']]],
   ['Mashqlar', [['practice:listening', 'listening', 'Listening'], ['practice:reading', 'reading', 'Reading'], ['practice:writing', 'writing', 'Writing'], ['practice:speaking', 'speaking', 'Speaking'], ['practice:vocabulary', 'vocabulary', 'Vocabulary'], ['practice:paraphrase', 'paraphrase', 'Paraphrasing'], ['practice:grammar', 'grammar', 'Grammar'], ['podcasts', 'podcast', 'Podcastlar']]],
-  ['Jonli mashq', [['daily', 'daily', 'Kunlik topshiriq'], ['battle', 'battle', 'Battle'], ['partner', 'partner', 'Speaking partner']]],
+  ['Jonli mashq', [['daily', 'daily', 'Kunlik topshiriq'], ['battle', 'battle', 'Battle'], ['league', 'league', 'Haftalik liga'], ['dict', 'dict', 'Diktant'], ['errs', 'errs', 'Xatoni top'], ['speed', 'speed', 'Tezkor o\'qish'], ['partner', 'partner', 'Speaking partner']]],
   ['Mening', [['cards', 'cards', 'So\'z kartochkalari'], ['results', 'results', 'Natijalarim']]]
 ];
 function viewCount(v) { var p = v.split(':'); if (p[0] === 'mock') return p[1] === 'full' ? countBy('full') : countBy('mock', p[1]); if (p[0] === 'practice') return countBy('practice', p[1]); if (v === 'podcasts') return countBy('podcast'); if (v === 'results') return S.results.length; return ''; }
@@ -1098,7 +1140,7 @@ function shell(inner) {
   var s = S.student, ini = ((s.firstName[0] || '') + (s.lastName[0] || '')).toUpperCase();
   var side = '<div class="logo"><div class="mk">MF</div>Mr. Frank Academy</div><button class="side-search" id="side-search" type="button"><span>🔍</span><span class="grow">Qidirish</span><kbd>Ctrl K</kbd></button>' + MENU.map(function (g) {
     return (g[0] ? '<h6>' + esc(g[0]) + '</h6>' : '') + g[1].map(function (m) {
-      var ic = m[1] === 'home' ? '<span class="ic plain">⌂</span>' : m[1] === 'daily' ? '<span class="ic plain">☀</span>' : m[1] === 'cards' ? '<span class="ic plain">📇</span>' : m[1] === 'results' ? '<span class="ic plain">✓</span>' : icon(m[1]);
+      var ic = m[1] === 'home' ? '<span class="ic plain">⌂</span>' : m[1] === 'daily' ? '<span class="ic plain">☀</span>' : m[1] === 'cards' ? '<span class="ic plain">📇</span>' : m[1] === 'results' ? '<span class="ic plain">✓</span>' : m[1] === 'league' ? '<span class="ic plain">🏅</span>' : m[1] === 'dict' ? '<span class="ic plain">🎧</span>' : m[1] === 'errs' ? '<span class="ic plain">🔎</span>' : m[1] === 'speed' ? '<span class="ic plain">⚡</span>' : icon(m[1]);
       var c = viewCount(m[0]); return '<button class="nv' + (S.view === m[0] ? ' on' : '') + '" data-v="' + m[0] + '">' + ic + '<span>' + esc(m[2]) + '</span>' + (c !== '' ? '<span class="cnt">' + c + '</span>' : '') + '</button>';
     }).join('');
   }).join('') + '<div class="me"><button class="me-btn" id="me-open" title="Profil">' + avHtml(S.prof && S.prof.avatar, s.firstName + ' ' + s.lastName) + '<div style="line-height:1.2;flex:1;text-align:left"><div class="nm">' + esc(s.firstName + ' ' + s.lastName) + '</div><div class="gp">' + (s.guest ? 'Mehmon' : esc(s.group) + ' guruh') + ' <span class="lvslot">' + lvBadge(S.prof && S.prof.level) + '</span></div></div></button><button class="btn ghost sm" id="lo">Chiqish</button></div>';
@@ -1131,6 +1173,10 @@ function go(v) {
   if (v === 'results') return renderResults();
   if (v === 'daily') return renderDaily();
   if (v === 'cards') return renderCards();
+  if (v === 'league') return renderLeague();
+  if (v === 'dict') return renderDict();
+  if (v === 'errs') return renderErrs();
+  if (v === 'speed') return renderSpeed();
   if (v === 'partner') return renderPartner();
   if (v === 'battle') return renderBattle();
   if (v === 'podcasts') return renderList('podcast', 'podcast');
@@ -1173,6 +1219,7 @@ function renderHome() {
     '<div class="card pad codebox"><b style="font-size:17px">Mock kodini kiriting</b><div style="color:#c7cdf0;font-size:14px;margin:4px 0 14px">O\'qituvchi bergan kod bilan yopiq mock yoki Full Mock ochiladi.</div><div class="row"><input class="input grow" id="mc" placeholder="Masalan: AB12CD" maxlength="12"><button class="btn amber" id="mcb">Ochish</button></div></div></div>' +
     '<div class="two" style="margin-top:14px"><div class="card pt-banner" data-v2="battle">' + icon('battle') + '<div class="grow"><b style="font-size:18px">⚔️ Battle</b><div class="muted small" style="margin-top:2px">Tasodifiy raqib bilan 6 ta mavzuda bellashuv. G\'alabalar bilan A2 dan C1 gacha daraja oshadi.</div></div><button class="btn sm">O\'ynash →</button></div>' +
     '<div class="card pt-banner" data-v2="partner">' + icon('partner') + '<div class="grow"><b style="font-size:18px">🎙 Speaking partner</b><div class="muted small" style="margin-top:2px">Tasodifiy suhbatdosh bilan ovozli suhbat va imtihon savollari.</div></div><button class="btn sm">Boshlash →</button></div></div>' +
+    '<div class="tiles tiles3 tiles4" style="margin-top:14px"><div class="card tile" data-v2="league"><span class="ic plain big">🏅</span><b>Haftalik liga</b><div class="small muted">' + LGN[(S.prof && S.prof.league) || 0] + ' · bu hafta ' + ((S.prof && S.prof.wkXp) || 0) + ' XP</div></div><div class="card tile" data-v2="dict"><span class="ic plain big">🎧</span><b>Diktant</b><div class="small muted">Gap, raqam va ismlarni eshitib yozing</div></div><div class="card tile" data-v2="errs"><span class="ic plain big">🔎</span><b>Xatoni top</b><div class="small muted">Eng ko\'p uchraydigan xatolar</div></div><div class="card tile" data-v2="speed"><span class="ic plain big">⚡</span><b>Tezkor o\'qish</b><div class="small muted">45–90 soniya · asosiy g\'oyani toping</div></div></div>' +
     (S.student.guest ? '<div class="demo" style="margin-top:14px">👋 Siz <b>mehmon</b> sifatida kirdingiz: bepul mashqlar, ochiq mocklar va Speaking partner ochiq. 🔒 belgili materiallar akademiya o\'quvchilari uchun.</div>' : '') +
     '<div class="grp-h"><b>Mock testlar</b></div><div class="tiles">' + ['listening', 'reading', 'writing', 'speaking'].map(function (k) { return '<div class="card tile" data-v2="mock:' + k + '">' + icon(k, 1) + '<b>' + SKILLS[k].t + '</b><div class="muted small">' + SKILLS[k].d + '</div><div class="small" style="font-weight:600">' + countBy('mock', k) + ' ta mock</div></div>'; }).join('') + '</div>' +
     '<div class="grp-h"><b>Mashqlar</b></div><div class="tiles">' + ['vocabulary', 'paraphrase', 'grammar', 'podcast'].map(function (k) { var v = k === 'podcast' ? 'podcasts' : 'practice:' + k; return '<div class="card tile" data-v2="' + v + '">' + icon(k, 1) + '<b>' + SKILLS[k].t + '</b><div class="muted small">' + SKILLS[k].d + '</div><div class="small" style="font-weight:600">' + (k === 'podcast' ? countBy('podcast') : countBy('practice', k)) + ' ta</div></div>'; }).join('') + '</div>' +
@@ -1570,6 +1617,7 @@ function heroHome(overall) {
     '<div class="hx-side">' +
       '<div class="hx-stat"><div class="sk-fire' + (p.activeToday ? ' lit' : '') + '">🔥<b>' + st + '</b></div><div><div class="hx-k">Seriya</div><b>' + (st ? st + ' kun' : 'Boshlang!') + '</b><div class="muted small">' + (p.activeToday ? 'Bugun bajarildi ✓' : (st ? 'Bugun ham mashq qiling' : 'Har kuni 1 ta mashq')) + '</div></div></div>' +
       '<div class="hx-stat hx-lv"><div class="hx-orb" style="--lv:' + (LV_COL[lv] || '#7c3aed') + '">' + esc(lv) + '</div><div class="grow"><div class="hx-k">Battle darajasi</div><b>' + (p.xp || 0) + ' XP</b><div class="hx-bar"><i style="width:' + pct + '%"></i></div><div class="muted small">' + (p.next ? p.nextLevel + ' gacha ' + (p.next - (p.xp || 0)) + ' XP' : (p.level ? 'Eng yuqori daraja 🏆' : 'Battle o\'ynab XP yig\'ing')) + '</div></div></div>' +
+      '<button class="hx-stat hx-lg" data-v2="league" type="button"><div class="lg-orb lg' + (p.league || 0) + '">🏅</div><div class="grow" style="text-align:left"><div class="hx-k">Haftalik liga</div><b>' + LGN[p.league || 0] + '</b><div class="muted small">Bu hafta ' + (p.wkXp || 0) + ' XP · reytingni ko\'rish →</div></div></button>' +
     '</div></section>' +
     (p.cardsDue ? '<div class="card cd-remind" id="go-cards"><span>📇</span><div class="grow"><b>' + p.cardsDue + ' ta kartochka</b> takrorlashni kutmoqda <span class="muted small">— xato qilgan so\'z va savollaringiz</span></div><span class="btn sm">Takrorlash →</span></div>' : '');
 }
@@ -1611,15 +1659,16 @@ function liveBoardModal(id) {
     if (!document.body.contains(m)) return clearInterval(t);
     call('liveBoard', { studentId: S.student.id, code: S.code, liveId: id }).then(function (r) {
       var el = $('#lb-body', m); if (!el) return;
-      el.className = ''; el.innerHTML = '<div class="muted small" style="margin-bottom:8px">' + esc(r.title) + ' · ' + r.rows.length + ' ishtirokchi</div>' + (r.rows.length ? '<ol class="lb">' + r.rows.map(function (x, i) {
+      var myI = -1; r.rows.forEach(function (x, i) { if (x.studentId === S.student.id) myI = i; });
+      el.className = ''; el.innerHTML = (r.olymp && myI >= 0 ? '<div class="card pad cert-cta"><div class="grow"><b>🎓 Sizning o\'rningiz: ' + (myI + 1) + ' / ' + r.rows.length + '</b><div class="muted small">Olimpiada qatnashchisi sertifikatini oling</div></div><button class="btn amber sm" id="lb-cert">Sertifikat</button></div>' : '') + '<div class="muted small" style="margin-bottom:8px">' + esc(r.title) + ' · ' + r.rows.length + ' ishtirokchi</div>' + (r.rows.length ? '<ol class="lb">' + r.rows.map(function (x, i) {
         return '<li class="' + (x.studentId === S.student.id ? 'me' : '') + '"><span class="bt-medal">' + (['🥇', '🥈', '🥉'][i] || (i + 1) + '.') + '</span><b>' + esc(x.name) + '</b><span class="muted small">' + esc(x.group) + '</span><span class="lb-sc">' + x.correct + '/' + x.total + (x.score75 !== '' ? ' · ' + x.score75 + '/75' : '') + '</span><span class="muted small">' + fmtDur(x.sec) + '</span></li>'; }).join('') + '</ol>' : '<div class="muted">Hali hech kim topshirmagan.</div>');
+      var cb = $('#lb-cert', m); if (cb) cb.onclick = function () { clearInterval(t); certModal(r, myI); };
     }).catch(function () {});
   };
   $('#lb-x', m).onclick = function () { clearInterval(t); closeModal(); };
   load(); t = setInterval(load, 10000);
 }
 function liveSlot() {
-  if (S.student.guest) return;
   call('liveNow', { studentId: S.student.id, code: S.code }).then(function (r) {
     var el = $('#live-slot'); if (!el || !r.list.length) return;
     var skew = Date.now() - r.serverNow;
@@ -1628,7 +1677,7 @@ function liveSlot() {
       host.innerHTML = r.list.map(function (L) {
         var left = L.startAt + skew - Date.now(), started = left <= 0;
         var when = new Date(L.startAt + skew), hm = ('0' + when.getHours()).slice(-2) + ':' + ('0' + when.getMinutes()).slice(-2);
-        return '<div class="card live-card' + (started ? ' on' : '') + '"><div class="live-dot"></div><div class="grow"><div class="muted small">' + (started ? '🔴 JONLI MOCK BOSHLANDI' : 'Jonli mock · bugun ' + hm + ' da') + '</div><b style="font-size:17px">' + esc(L.title) + '</b><div class="muted small">' + L.minutes + ' daqiqa · guruhingiz bir vaqtda yechadi, natijalar jonli reytingda</div></div>' +
+        return '<div class="card live-card' + (started ? ' on' : '') + '"><div class="live-dot"></div><div class="grow"><div class="muted small">' + (L.olymp ? (started ? '🏆 MOCK OLIMPIADA BOSHLANDI' : '🏆 Mock Olimpiada · ' + hm + ' da') : (started ? '🔴 JONLI MOCK BOSHLANDI' : 'Jonli mock · bugun ' + hm + ' da')) + '</div><b style="font-size:17px">' + esc(L.title) + '</b><div class="muted small">' + L.minutes + ' daqiqa · ' + (L.olymp ? 'hamma uchun ochiq — reyting va sertifikat' : 'guruhingiz bir vaqtda yechadi, natijalar jonli reytingda') + '</div></div>' +
           (L.done ? '<button class="btn ghost" data-lvb="' + L.id + '">🏆 Reyting</button>' : started ? '<button class="btn amber" data-lvs="' + L.id + '" data-it="' + L.itemId + '">▶ Boshlash</button>' : '<div class="live-cd">' + fmtDur(Math.ceil(left / 1000)) + '</div>') + '</div>';
       }).join('');
       $$('[data-lvs]').forEach(function (b) { b.onclick = function () { clearInterval(S.liveT); openItem(b.getAttribute('data-it'), { liveId: b.getAttribute('data-lvs') }); }; });
@@ -1650,6 +1699,610 @@ function tourCard(el) {
 
 /* ---------------- word cards (Leitner) ---------------- */
 var CD = null;
+
+/* ================= Drills: dictation & error hunt, weekly league, olympiad certificate ================= */
+var DICT = [
+// ---- B1 sentences
+{l:'B1',t:'sent',s:'The library is closed on Sundays.'},
+{l:'B1',t:'sent',s:'Please bring a pen and a notebook to the lesson.'},
+{l:'B1',t:'sent',s:'My brother works as a nurse in a large hospital.'},
+{l:'B1',t:'sent',s:'We usually go to the mountains in the summer.'},
+{l:'B1',t:'sent',s:'The museum opens at nine in the morning.'},
+{l:'B1',t:'sent',s:'I have never been to a football match before.'},
+{l:'B1',t:'sent',s:'Could you tell me where the station is, please?'},
+{l:'B1',t:'sent',s:'She bought a new jacket because it was cold.'},
+{l:'B1',t:'sent',s:'There are two swimming pools at the sports centre.'},
+{l:'B1',t:'sent',s:'The weather was terrible, so we stayed at home.'},
+{l:'B1',t:'sent',s:'Students should arrive ten minutes before the exam.'},
+{l:'B1',t:'sent',s:'My favourite subject at school was geography.'},
+{l:'B1',t:'sent',s:'You can leave your bicycle next to the entrance.'},
+{l:'B1',t:'sent',s:'The course costs forty pounds for the whole month.'},
+{l:'B1',t:'sent',s:'He forgot his umbrella on the bus yesterday.'},
+{l:'B1',t:'sent',s:'Our neighbours have a beautiful garden full of roses.'},
+// ---- B2 sentences
+{l:'B2',t:'sent',s:'The factory was built at the beginning of the twentieth century.'},
+{l:'B2',t:'sent',s:'Volunteers are responsible for looking after the animals.'},
+{l:'B2',t:'sent',s:'Although it was raining heavily, the match went ahead.'},
+{l:'B2',t:'sent',s:'Applicants must have at least two years of experience.'},
+{l:'B2',t:'sent',s:'The main advantage of the scheme is that it saves energy.'},
+{l:'B2',t:'sent',s:'Many people underestimate how much water they waste.'},
+{l:'B2',t:'sent',s:'The exhibition attracted visitors from all over the country.'},
+{l:'B2',t:'sent',s:'Researchers discovered that the bridge needed urgent repairs.'},
+{l:'B2',t:'sent',s:'If I had known about the delay, I would have taken a taxi.'},
+{l:'B2',t:'sent',s:'The company decided to reduce its use of plastic packaging.'},
+{l:'B2',t:'sent',s:'Participants received a certificate at the end of the course.'},
+{l:'B2',t:'sent',s:'The new library has become extremely popular with teenagers.'},
+{l:'B2',t:'sent',s:'Tickets can be booked online or at the box office.'},
+{l:'B2',t:'sent',s:'The government introduced stricter rules on air pollution.'},
+{l:'B2',t:'sent',s:'Most accidents happen because drivers are distracted.'},
+{l:'B2',t:'sent',s:'She was surprised by how friendly the local people were.'},
+// ---- C1 sentences
+{l:'C1',t:'sent',s:'The findings suggest that sleep plays a crucial role in memory.'},
+{l:'C1',t:'sent',s:'Critics argued that the experiment had been poorly designed.'},
+{l:'C1',t:'sent',s:'The phenomenon is particularly common in densely populated cities.'},
+{l:'C1',t:'sent',s:'Neglecting small repairs often turns out to be a false economy.'},
+{l:'C1',t:'sent',s:'Archaeologists have uncovered evidence of a much earlier settlement.'},
+{l:'C1',t:'sent',s:'The initiative was met with considerable scepticism at first.'},
+{l:'C1',t:'sent',s:'Consumers are increasingly concerned about the origin of their food.'},
+{l:'C1',t:'sent',s:'The decline in insect populations has alarmed many scientists.'},
+{l:'C1',t:'sent',s:'Her research focuses on the psychology of decision making.'},
+{l:'C1',t:'sent',s:'Rarely has a single invention transformed daily life so profoundly.'},
+{l:'C1',t:'sent',s:'The committee postponed its decision until further evidence was available.'},
+{l:'C1',t:'sent',s:'Genuine progress requires cooperation between governments and businesses.'},
+{l:'C1',t:'sent',s:'The museum houses an extraordinary collection of medieval manuscripts.'},
+{l:'C1',t:'sent',s:'Its popularity owes a great deal to clever marketing.'},
+{l:'C1',t:'sent',s:'The policy has had a disproportionate impact on rural communities.'},
+{l:'C1',t:'sent',s:'Few predicted how rapidly the technology would be adopted.'},
+// ---- numbers (write only the number / code)
+{l:'all',t:'num',q:'Write the price.',say:'The ticket costs twelve pounds fifty.',s:'12.50',a:['£12.50','12,50']},
+{l:'all',t:'num',q:'Write the time.',say:'The coach leaves at a quarter to eight.',s:'7.45',a:['7:45','07:45','quarter to eight']},
+{l:'all',t:'num',q:'Write the year.',say:'The castle was built in eighteen twenty.',s:'1820'},
+{l:'all',t:'num',q:'Write the phone number.',say:'You can call us on oh seven nine double four, six one two, three eight.',s:'07944612338',a:['07944 612 338','079446 12338']},
+{l:'all',t:'num',q:'Write the date.',say:'The course starts on the twenty-third of September.',s:'23 September',a:['23rd September','September 23','23.09','23/09']},
+{l:'all',t:'num',q:'Write the room number.',say:'The meeting is in room three hundred and fifteen.',s:'315'},
+{l:'all',t:'num',q:'Write the percentage.',say:'Students get a fifteen per cent discount.',s:'15%',a:['15','15 per cent','15 percent']},
+{l:'all',t:'num',q:'Write the distance in kilometres.',say:'The walk is about six and a half kilometres long.',s:'6.5',a:['6,5','6.5 km','six and a half']},
+{l:'all',t:'num',q:'Write the flight number.',say:'Flight B A two seven nine is now boarding.',s:'BA279',a:['BA 279']},
+{l:'all',t:'num',q:'Write the number of people.',say:'More than four thousand three hundred people attended.',s:'4300',a:['4,300','4 300']},
+{l:'all',t:'num',q:'Write the price.',say:'Adult membership is ninety-nine pounds a year.',s:'99',a:['£99']},
+{l:'all',t:'num',q:'Write the time.',say:'Doors open at half past six.',s:'6.30',a:['6:30','18:30','18.30','half past six']},
+{l:'all',t:'num',q:'Write the year.',say:'The company was founded in two thousand and nine.',s:'2009'},
+{l:'all',t:'num',q:'Write the age.',say:'Children under the age of fourteen must be accompanied.',s:'14'},
+// ---- spelling (names spelled letter by letter)
+{l:'all',t:'spell',q:'Write the surname.',say:'My surname is Karimov. That is K, A, R, I, M, O, V.',s:'Karimov'},
+{l:'all',t:'spell',q:'Write the street name.',say:'The office is on Thornley Road. T, H, O, R, N, L, E, Y.',s:'Thornley'},
+{l:'all',t:'spell',q:'Write the surname.',say:'The manager is Mrs Whitfield. W, H, I, T, F, I, E, L, D.',s:'Whitfield'},
+{l:'all',t:'spell',q:'Write the name of the hotel.',say:'We are staying at the Ashcombe Hotel. A, S, H, C, O, M, B, E.',s:'Ashcombe'},
+{l:'all',t:'spell',q:'Write the surname.',say:'Please ask for Mr Pearce. P, E, A, R, C, E.',s:'Pearce'},
+{l:'all',t:'spell',q:'Write the town.',say:'The farm is near Glenmore. G, L, E, N, M, O, R, E.',s:'Glenmore'},
+{l:'all',t:'spell',q:'Write the surname.',say:'The teacher is Ms Okafor. O, K, A, F, O, R.',s:'Okafor'},
+{l:'all',t:'spell',q:'Write the name of the park.',say:'Meet me at Bellingham Park. B, E, double L, I, N, G, H, A, M.',s:'Bellingham'},
+{l:'all',t:'spell',q:'Write the surname.',say:'The speaker today is Doctor Haddow. H, A, double D, O, W.',s:'Haddow'},
+{l:'all',t:'spell',q:'Write the street name.',say:'The shop is on Quayside Lane. Q, U, A, Y, S, I, D, E.',s:'Quayside'},
+{l:'all',t:'spell',q:'Write the surname.',say:'The guide is called Mr Rashidov. R, A, S, H, I, D, O, V.',s:'Rashidov'},
+{l:'all',t:'spell',q:'Write the name of the café.',say:'The café is called Juniper. J, U, N, I, P, E, R.',s:'Juniper'},
+{l:'all',t:'spell',q:'Write the surname.',say:'My name is Laura Fenwick. F, E, N, W, I, C, K.',s:'Fenwick'},
+{l:'all',t:'spell',q:'Write the village.',say:'The festival is in Little Hexley. H, E, X, L, E, Y.',s:'Hexley'}
+];
+var ERRS = [
+{t:'I am agree with your opinion.',bad:'am agree',fix:'agree',o:['agree','am agreed','agreeing'],why:'“agree” — fe’l, oldidan “am” qo‘yilmaydi: I agree.'},
+{t:'She has been living here since three years.',bad:'since',fix:'for',o:['for','during','from'],why:'Davomiylik (3 yil) — “for”; boshlanish nuqtasi (2020) — “since”.'},
+{t:'I need some informations about the course.',bad:'informations',fix:'information',o:['information','an information','informationes'],why:'“information” sanalmaydi, ko‘plik shakli yo‘q.'},
+{t:'He explained me the rules of the game.',bad:'explained me',fix:'explained to me',o:['explained to me','explained for me','explained at me'],why:'explain something TO someone.'},
+{t:'People is worried about the environment.',bad:'is',fix:'are',o:['are','was','be'],why:'“people” — ko‘plik: people are.'},
+{t:'I am interesting in history.',bad:'interesting',fix:'interested',o:['interested','interest','interestingly'],why:'Odam his qiladi — interested; narsa qiziq — interesting.'},
+{t:'My sister is more older than me.',bad:'more older',fix:'older',o:['older','most old','more old'],why:'Qisqa sifatlar -er oladi, “more” qo‘shilmaydi.'},
+{t:'I look forward to hear from you.',bad:'hear',fix:'hearing',o:['hearing','heard','be hearing'],why:'look forward to + -ing: to hearing.'},
+{t:'We discussed about the problem yesterday.',bad:'discussed about',fix:'discussed',o:['discussed','discussed on','discussed for'],why:'discuss + to‘g‘ridan-to‘g‘ri to‘ldiruvchi, “about” kerak emas.'},
+{t:'If I will have time, I will call you.',bad:'will have',fix:'have',o:['have','would have','had had'],why:'If-gapda kelasi zamon uchun Present Simple: If I have time…'},
+{t:'She can speaks three languages.',bad:'speaks',fix:'speak',o:['speak','speaking','to speak'],why:'Modal fe’ldan keyin fe’lning oddiy shakli: can speak.'},
+{t:'I have visited London last year.',bad:'have visited',fix:'visited',o:['visited','had visit','was visiting'],why:'Aniq o‘tgan vaqt (last year) — Past Simple.'},
+{t:'The news are very surprising today.',bad:'are',fix:'is',o:['is','were','be'],why:'“news” — birlik: the news is.'},
+{t:'He gave me an useful advice.',bad:'an useful advice',fix:'some useful advice',o:['some useful advice','a useful advices','an useful advices'],why:'“advice” sanalmaydi; “useful” [ju:] tovushi bilan boshlanadi.'},
+{t:'I am living in Tashkent since 2015.',bad:'am living',fix:'have lived',o:['have lived','lived','live'],why:'Hozirgacha davom etayotgan holat + since — Present Perfect.'},
+{t:'Everybody have their own opinion.',bad:'have',fix:'has',o:['has','are having','having'],why:'“everybody” birlik fe’l oladi: everybody has.'},
+{t:'It depends of the weather.',bad:'of',fix:'on',o:['on','from','at'],why:'depend ON something.'},
+{t:'I am used to wake up early.',bad:'wake',fix:'waking',o:['waking','woke','be woken'],why:'be used to + -ing: I am used to waking up.'},
+{t:'She suggested me to take a break.',bad:'suggested me to take',fix:'suggested that I take',o:['suggested that I take','suggested me taking','suggested to me take'],why:'suggest + that + gap yoki suggest + -ing; “suggest me to” noto‘g‘ri.'},
+{t:'This is the most beautiful city I have ever saw.',bad:'saw',fix:'seen',o:['seen','see','was seeing'],why:'Present Perfect: have + V3 (seen).'},
+{t:'There is many shops in the centre.',bad:'is',fix:'are',o:['are','was','be'],why:'Ko‘plik ot bilan “there are”.'},
+{t:'I did a mistake in my essay.',bad:'did',fix:'made',o:['made','had','took'],why:'make a mistake — turg‘un birikma.'},
+{t:'We arrived to the airport at six.',bad:'arrived to',fix:'arrived at',o:['arrived at','arrived in to','reached to'],why:'arrive AT (bino/joy), arrive IN (shahar/mamlakat).'},
+{t:'My father works like a doctor.',bad:'like',fix:'as',o:['as','for','in'],why:'Kasb/vazifa — work AS a doctor; like = “o‘xshab”.'},
+{t:'Although it was cold, but we went out.',bad:'but',fix:'(nothing)',o:['(nothing)','so','and'],why:'“although” va “but” bitta gapda birga ishlatilmaydi.'},
+{t:'The film was so boring that I fell asleep in the half.',bad:'in the half',fix:'halfway through',o:['halfway through','in a half','at half'],why:'Yarmida — halfway through.'},
+{t:'I prefer tea than coffee.',bad:'than',fix:'to',o:['to','from','over than'],why:'prefer A TO B.'},
+{t:'He is very good in football.',bad:'in',fix:'at',o:['at','on','with'],why:'good AT something.'},
+{t:'Can you borrow me your pen?',bad:'borrow',fix:'lend',o:['lend','give back','take'],why:'lend — qarzga BERMOQ; borrow — qarzga OLMOQ.'},
+{t:'I went there for to buy some bread.',bad:'for to buy',fix:'to buy',o:['to buy','for buy','for buying to'],why:'Maqsad — to + fe’l: to buy.'},
+{t:'She is married with a doctor.',bad:'with',fix:'to',o:['to','on','by'],why:'married TO someone.'},
+{t:'It was a very good news for us.',bad:'a very good news',fix:'very good news',o:['very good news','a very good new','very goods news'],why:'“news” sanalmaydi — “a” qo‘yilmaydi.'},
+{t:'I have two brothers and one of them are a teacher.',bad:'are',fix:'is',o:['is','were','be'],why:'one of them — birlik: is.'},
+{t:'We had a lot of funs at the party.',bad:'funs',fix:'fun',o:['fun','funny','fun things'],why:'“fun” sanalmaydi.'},
+{t:'The man which lives next door is a pilot.',bad:'which',fix:'who',o:['who','whose','whom'],why:'Odam uchun — who (yoki that).'},
+{t:'I am going to the gym two times in a week.',bad:'in a week',fix:'a week',o:['a week','by week','on week'],why:'Takroriylik: twice a week / two times a week.'},
+{t:'She didn\'t went to school yesterday.',bad:'went',fix:'go',o:['go','gone','going'],why:'did/didn’t + fe’lning oddiy shakli.'},
+{t:'He has got a lot of homeworks.',bad:'homeworks',fix:'homework',o:['homework','homeworkes','home works'],why:'“homework” sanalmaydi.'},
+{t:'My friend advised me buying a laptop.',bad:'buying',fix:'to buy',o:['to buy','buy','bought'],why:'advise someone TO do something.'},
+{t:'We must to wear a uniform at school.',bad:'must to wear',fix:'must wear',o:['must wear','must wearing','must be wear'],why:'must + fe’l (to-siz).'},
+{t:'It is very difficult to find a work in my town.',bad:'a work',fix:'a job',o:['a job','a works','an employment'],why:'“work” sanalmaydi; sanaladigan — a job.'},
+{t:'I will tell you when I will arrive.',bad:'will arrive',fix:'arrive',o:['arrive','would arrive','arrived'],why:'when/after/before-gapda kelasi zamon uchun Present Simple.'},
+{t:'In my opinion, I think that cars are dangerous.',bad:'In my opinion, I think',fix:'In my opinion,',o:['In my opinion,','In my opinion, I am thinking','To my opinion,'],why:'“In my opinion” va “I think” bir xil ma’no — takror.'},
+{t:'Nowadays, technology is developing very fastly.',bad:'fastly',fix:'fast',o:['fast','fastest','more fastly'],why:'“fast” — ravish shakli ham fast.'},
+{t:'This problem effects many young people.',bad:'effects',fix:'affects',o:['affects','effect','infects'],why:'affect — fe’l (ta’sir qilmoq); effect — ot (ta’sir).'},
+{t:'I am agree that education is important.',bad:'am agree',fix:'agree',o:['agree','am agreeing','agreed'],why:'agree — fe’l: I agree that…'},
+{t:'The number of cars have increased.',bad:'have',fix:'has',o:['has','are','were'],why:'“the number of” — birlik: has increased.'},
+{t:'A lot of people thinks that money brings happiness.',bad:'thinks',fix:'think',o:['think','thinking','is thinking'],why:'a lot of people — ko‘plik.'},
+{t:'Firstly, secondly and the last, …',bad:'the last',fix:'lastly',o:['lastly','at last','the lastly'],why:'Sanashda: firstly, secondly, lastly / finally.'},
+{t:'This kind of jobs are very stressful.',bad:'This kind of jobs are',fix:'This kind of job is',o:['This kind of job is','This kinds of job are','These kind of job is'],why:'this kind of + birlik ot + birlik fe’l.'},
+{t:'Children should spend less time in front of the computers screen.',bad:'computers screen',fix:'computer screen',o:['computer screen','computer\'s screens','computers screens'],why:'Ot sifat vazifasida birlikda: a computer screen.'},
+{t:'I hope you are fine and your family too is fine.',bad:'your family too is fine',fix:'your family is fine too',o:['your family is fine too','too your family is fine','your family is too fine'],why:'“too” gap oxirida keladi.'},
+{t:'Living in a city has many advantages, for example, there is a lot of entertainments.',bad:'entertainments',fix:'entertainment',o:['entertainment','entertaining','entertainers'],why:'“entertainment” umumiy ma’noda sanalmaydi.'},
+{t:'I am writing to complain about the service which I received it.',bad:'received it',fix:'received',o:['received','had received it','received them'],why:'which-gapda to‘ldiruvchi takrorlanmaydi.'},
+{t:'More and more people are moving to cities in order to finding jobs.',bad:'to finding',fix:'to find',o:['to find','for find','to found'],why:'in order to + fe’lning oddiy shakli.'},
+{t:'Despite of the rain, the event was a success.',bad:'Despite of',fix:'Despite',o:['Despite','In spite','Despite to'],why:'despite (of-siz) yoki in spite of.'},
+{t:'The children were very exciting about the trip.',bad:'exciting',fix:'excited',o:['excited','excitement','excite'],why:'His-tuyg‘u — excited; sabab bo‘luvchi — exciting.'},
+{t:'I would like to know if is it possible to change my booking.',bad:'is it',fix:'it is',o:['it is','is','it does'],why:'Bilvosita savolda tartib: if it is possible.'},
+{t:'He asked me where did I live.',bad:'did I live',fix:'I lived',o:['I lived','do I live','I live did'],why:'Ko‘chirma savolda savol tartibi bo‘lmaydi: where I lived.'},
+{t:'One of the main reason is pollution.',bad:'reason',fix:'reasons',o:['reasons','reasones','of reason'],why:'one of the + ko‘plik ot.'}
+];
+
+/* Tezkor o'qish — 30 original texts. q: [prompt, options (correct FIRST, shuffled at runtime), why]. k = key sentence (main idea). */
+var SPQ = ['Choose the best heading for the text.', 'What is the main idea of the text?', 'Why did the writer write this text?'];
+var SPEED = [
+// ================= B1 (60 s) =================
+{id:'s01',l:'B1',ti:'A library with no books',
+t:"In the small town of Hartley, the most popular library does not lend books. Instead, it lends tools. People can borrow a drill, a ladder, a sewing machine or even a tent for up to one week, and it costs nothing.\n\nThe idea came from a group of neighbours who noticed that most people use a drill for only a few minutes a year. \"Why should every family buy one?\" asked Maria Lopez, one of the organisers. Now the tool library has more than four hundred items and nine hundred members.\n\nMembers say it saves them money and space at home. It also helps the environment, because fewer things are made and thrown away. Some volunteers even run free workshops on Saturdays, where they show people how to repair old furniture.",
+k:"Instead, it lends tools.",
+q:[['Borrowing instead of buying',['Free repair lessons for everyone','Why families need more tools','A new bookshop opens in Hartley'],'Matn asbob-uskunalarni sotib olish o‘rniga qarzga olish haqida. “Repair lessons” — faqat oxirgi gapdagi detal (Part 3 tuzog‘i).'],
+   ['A town has a library where people can borrow tools for free.',['Most people in Hartley do not like reading books.','Tools are becoming too expensive to buy.','Volunteers repair furniture for the people of Hartley.'],'Birinchi abzats asosiy g‘oyani beradi: kitob emas, asbob qarzga beriladi.'],
+   ['to describe an unusual local project',['to persuade readers to buy a drill','to complain about a library','to explain how to repair furniture'],'Muallif shunchaki qiziqarli loyihani tasvirlaydi, hech narsaga ishontirmaydi.']]},
+{id:'s02',l:'B1',ti:'Learning on the bus',
+t:"Many students in big cities spend more than an hour a day on buses and trains. For years, most of them simply looked out of the window or played games on their phones. But a new study suggests that this time could be used much better.\n\nResearchers asked two hundred students to listen to short English podcasts during their journey to school. After three months, these students knew around thirty per cent more words than a group who did not listen. They also said that they felt less bored and tired on the way.\n\nThe researchers believe the secret is regular, short practice. \"Fifteen minutes every day is better than two hours once a week,\" explains Dr Paul Green. He recommends choosing podcasts about topics you already enjoy, such as sport or music.",
+k:"this time could be used much better",
+q:[['Making use of travel time',['Why buses are always late','Students who hate podcasts','Sport and music for beginners'],'Asosiy fikr: yo‘ldagi vaqtni o‘qishga ishlatish. Sport va musiqa — faqat misol.'],
+   ['Listening to podcasts while travelling can help students learn English.',['Students should stop using phones on buses.','Long lessons once a week are the best way to learn.','Most students enjoy their journey to school.'],'Tadqiqot natijasi: podkast tinglaganlar 30% ko‘proq so‘z bilgan.'],
+   ['to share the results of a study and give advice',['to advertise a new bus company','to criticise students who play games','to describe a famous podcast'],'Tadqiqot natijalari + Dr Green maslahati.']]},
+{id:'s03',l:'B1',ti:'Phones off at dinner',
+t:"When Sarah Ahmed noticed that her teenage children spent every meal looking at their screens, she decided to try an experiment. For one month, nobody in the family was allowed to bring a phone to the dinner table, not even her.\n\nThe first week was difficult. Her son complained that he was missing important messages, and her daughter said dinner was boring. But slowly things started to change. The family began to talk about their day, tell jokes and plan weekends together. Meals also became longer, sometimes lasting almost an hour.\n\nAt the end of the month, Sarah asked the children whether they wanted to continue. To her surprise, both of them said yes. \"We actually know what is happening in each other's lives now,\" her daughter explained.",
+k:"For one month, nobody in the family was allowed to bring a phone to the dinner table",
+q:[['A family experiment that worked',['Teenagers who miss messages','How to cook a quick dinner','Why phones are dangerous'],'Tajriba boshida qiyin bo‘lgan, lekin natija ijobiy. “Miss messages” — faqat birinchi haftadagi detal.'],
+   ['A family became closer after they stopped using phones at meals.',['Teenagers cannot live without their phones.','Long meals are bad for your health.','Sarah\'s children refused to follow her rules.'],'Oxirida bolalar ham davom ettirishni xohlagan.'],
+   ['to tell a story about a positive change in a family',['to sell a new kind of phone','to give cooking advice','to warn parents about social media'],'Bu — hikoya (story), oilaviy o‘zgarish haqida.']]},
+{id:'s04',l:'B1',ti:'Second-hand fashion',
+t:"Ten years ago, many young people felt embarrassed to wear second-hand clothes. Today, it is one of the fastest-growing trends in fashion. Websites and apps where people sell their old clothes now have millions of users, and some popular shops have opened second-hand sections.\n\nThere are several reasons for this change. Second-hand clothes are often much cheaper than new ones, and buyers can find unusual items that nobody else is wearing. But many young shoppers say the main reason is the environment. Making new clothes uses a lot of water and energy, and millions of tonnes end up in rubbish bins every year.\n\nExperts think the trend will continue. \"The most sustainable jacket,\" says one designer, \"is the one that already exists.\"",
+k:"Today, it is one of the fastest-growing trends in fashion.",
+q:[['Old clothes become cool',['How much water a jacket needs','The end of fashion shops','Why teenagers feel embarrassed'],'Asosiy g‘oya: ikkinchi qo‘l kiyim endi trend. Suv haqidagi gap — detal.'],
+   ['Buying second-hand clothes has become very popular, especially for environmental reasons.',['Second-hand clothes are always better quality.','Fashion designers want people to stop buying clothes.','Young people still feel embarrassed about old clothes.'],'O‘tmish (uyalish) va hozir (trend) taqqoslanadi; asosiy sabab — atrof-muhit.'],
+   ['to explain a trend and the reasons for it',['to advertise a fashion app','to describe how clothes are made','to tell readers to throw away old clothes'],'Trend + sabablar + kelajak.']]},
+{id:'s05',l:'B1',ti:'Dogs in the classroom',
+t:"At Westbrook Primary School, one of the most popular members of staff has four legs. Biscuit, a calm golden retriever, comes to school three days a week with his owner, a reading teacher.\n\nChildren who find reading difficult take turns to read stories aloud to Biscuit. \"He never laughs when I make a mistake,\" says eight-year-old Tom. Teachers have noticed that these children are more relaxed and read for longer when the dog is there. Some parents were worried about allergies at first, so the school keeps Biscuit in one special room.\n\nThe head teacher says the results have been excellent. Reading scores have gone up, and children who used to hate reading now ask to visit the library. Two other schools in the area are now planning to do the same.",
+k:"Children who find reading difficult take turns to read stories aloud to Biscuit.",
+q:[['A furry reading helper',['Parents worried about allergies','The best dog for families','A school without a library'],'Asosiy g‘oya — it bolalarga o‘qishda yordam beradi. Allergiya — kichik detal.'],
+   ['A school dog helps children become more confident readers.',['Dogs should be allowed in every classroom.','Many children are afraid of dogs.','Teachers prefer dogs to children.'],'Natijalar: bolalar xotirjam, o‘qish ballari oshgan.'],
+   ['to report on a successful school project',['to warn about dogs in schools','to sell golden retrievers','to complain about reading scores'],'Muvaffaqiyatli loyiha haqida xabar.']]},
+{id:'s06',l:'B1',ti:'Night markets',
+t:"In many Asian cities, the most exciting time to go shopping is not during the day but after dark. Night markets open in the early evening and often stay busy until midnight. Hundreds of small stalls sell everything from cheap clothes and phone cases to hot noodles and fresh fruit.\n\nFor local people, night markets are an important part of social life. Families go there after work to eat dinner together, and teenagers meet their friends. For tourists, they are a great chance to try local food at low prices and to see how people really live.\n\nHowever, some markets are changing. As cities grow, the land becomes more valuable, and several famous markets have been closed to build shopping centres. Many people hope the remaining markets will be protected.",
+k:"night markets are an important part of social life",
+q:[['Shopping and eating after dark',['How to cook hot noodles','Tourists who get lost','New shopping centres open everywhere'],'Matn tungi bozorlar haqida umumiy. Shopping centres — oxirgi abzatsdagi detal.'],
+   ['Night markets are popular places for food, shopping and meeting people, but some are disappearing.',['Night markets are only for tourists.','Shopping centres are better than markets.','Night markets are dangerous after midnight.'],'Ikkala tomoni bor: mashhur va ba’zilari yopilmoqda.'],
+   ['to describe a tradition and how it is changing',['to tell tourists to avoid markets','to advertise a shopping centre','to give a recipe for street food'],'Tasvir + o‘zgarish.']]},
+{id:'s07',l:'B1',ti:'The power of a short walk',
+t:"Most people know that exercise is good for the body, but many do not realise how much it helps the mind. Scientists have found that even a short walk of ten to fifteen minutes can improve your mood and help you think more clearly.\n\nIn one experiment, office workers who took a short walk at lunchtime said they felt happier and less stressed in the afternoon. They also had more new ideas in meetings. Walking outside, especially near trees or water, seemed to have the strongest effect.\n\nYou do not need special clothes or a gym membership. Experts suggest walking to the shop instead of driving, using the stairs, or having a \"walking meeting\" with a colleague. Small changes, they say, can make a big difference to how you feel every day.",
+k:"even a short walk of ten to fifteen minutes can improve your mood and help you think more clearly",
+q:[['Walk your way to a better mood',['Why gyms are too expensive','Meetings that last too long','How to build stronger muscles'],'Asosiy g‘oya: qisqa piyoda yurish kayfiyat va fikrlashga foyda.'],
+   ['Short walks are good for our mental health and thinking.',['Office workers should not take lunch breaks.','People need special clothes to exercise.','Walking is only useful near water.'],'Ruhiy salomatlik va fikrlash — asosiy fikr.'],
+   ['to explain a benefit and give practical tips',['to sell gym memberships','to describe a famous walker','to complain about office life'],'Foyda + amaliy maslahatlar.']]},
+{id:'s08',l:'B1',ti:'Too much homework?',
+t:"Should children get homework every day? In many countries, this question causes strong arguments between parents, teachers and students.\n\nSupporters of homework say it helps children practise what they learn in class and teaches them to work on their own. Some parents also like homework because it shows them what their children are studying.\n\nOn the other hand, critics say that too much homework makes children tired and stressed, and leaves no time for sport, hobbies or family. Some research suggests that for young children, homework has very little effect on their results.\n\nA few schools are now trying a middle way. Instead of daily worksheets, pupils get one small project a week, which they can choose themselves. Teachers say children are more interested, and parents say evenings are calmer.",
+k:"this question causes strong arguments",
+q:[['The homework debate',['Projects that children hate','Why teachers love worksheets','Sport is more important than school'],'Matn ikki tomonni ko‘rsatadi — bu “debate”.'],
+   ['People disagree about homework, and some schools are trying a new approach.',['Homework should be banned in all schools.','Children who do homework always get better results.','Parents want more homework for their children.'],'Ikki tomon + “middle way”.'],
+   ['to present different opinions on a topic',['to persuade parents to give more homework','to describe one teacher\'s life','to advertise a school'],'Turli fikrlarni taqdim etish — balanced text.']]},
+{id:'s09',l:'B1',ti:'Volunteering abroad',
+t:"Every year, thousands of young people spend part of their gap year volunteering in another country. They build schools, teach English, or help to protect wildlife. Many say it is the best experience of their lives.\n\nHowever, some experts warn that not all volunteering projects are helpful. Short trips of one or two weeks can sometimes cause problems. For example, children in orphanages may become attached to volunteers who then leave. In other cases, volunteers do jobs that local workers could be paid to do.\n\nSo how can you choose a good project? Experts advise looking for organisations that work closely with local communities, ask for useful skills, and expect volunteers to stay for at least a few months. Asking questions before you pay is always a good idea.",
+k:"some experts warn that not all volunteering projects are helpful",
+q:[['Choosing volunteer work carefully',['The best year of my life','Teaching English in Asia','Local workers lose their jobs'],'Asosiy g‘oya: ehtiyot bo‘lib tanlash. “Best experience” — birinchi abzats tuzog‘i.'],
+   ['Volunteering abroad can be valuable, but people should choose projects carefully.',['Volunteering abroad always helps local people.','Young people should never travel during a gap year.','Orphanages need more volunteers.'],'“However” dan keyingi qism — asosiy fikr.'],
+   ['to warn and advise people who want to volunteer',['to advertise a volunteering company','to describe one volunteer\'s trip','to persuade people to work in orphanages'],'Ogohlantirish + maslahat.']]},
+{id:'s10',l:'B1',ti:'A city of bicycles',
+t:"Twenty years ago, the streets of the Danish city of Odense were full of cars. Today, almost half of all journeys in the city centre are made by bicycle. How did this happen?\n\nThe city council made cycling easy and safe. It built more than five hundred kilometres of cycle lanes, many of them separated from the traffic. Traffic lights were changed so that cyclists could go first, and there are now free bicycle pumps on many street corners. At the same time, parking in the centre became more expensive.\n\nThe results have been impressive. The air is cleaner, the streets are quieter, and people are healthier. Shop owners were worried at first that they would lose customers, but in fact many say business has improved, because cyclists stop more often.",
+k:"The city council made cycling easy and safe.",
+q:[['How a city chose cycling',['Shop owners lose customers','The history of the bicycle','Free parking for everyone'],'Shahar velosipedni qanday tanlagani — asosiy g‘oya. Do‘kondorlar — detal (va aksincha bo‘lgan).'],
+   ['Good planning helped a city change from cars to bicycles.',['Cars have been banned in Odense.','Cycling is dangerous in big cities.','Shop owners in Odense are unhappy.'],'Kengash qarorlari natijasida o‘zgarish.'],
+   ['to explain how a city solved a problem',['to sell bicycles','to complain about traffic lights','to describe a cycling race'],'Muammo va yechim tushuntiriladi.']]},
+// ================= B2 (75 s) =================
+{id:'s11',l:'B2',ti:'The four-day week',
+t:"When a software company in New Zealand allowed its staff to work four days a week for the same pay, many business leaders expected chaos. Instead, the eight-week trial produced results that surprised even the company's owners.\n\nProductivity did not fall; in some teams it actually rose. Employees reported lower stress levels and a better balance between work and family life. Meetings became shorter and more focused, because everyone knew they had less time to waste. Sick days also dropped noticeably.\n\nSince then, similar trials have taken place in several countries, from Spain to Japan, with broadly similar findings. Critics point out that the model does not suit every industry: hospitals and shops, for example, cannot simply close for a day. Supporters respond that flexible rotas can solve this. Either way, the idea of the traditional five-day week is no longer as fixed as it once seemed.",
+k:"the idea of the traditional five-day week is no longer as fixed as it once seemed",
+q:[['Rethinking the working week',['Why hospitals must close on Fridays','Meetings that waste time','Chaos in a software company'],'Asosiy g‘oya: 5 kunlik hafta qayta ko‘rib chiqilmoqda. “Chaos” — kutilgan, lekin bo‘lmagan narsa.'],
+   ['Trials suggest a four-day week can work well, although it may not suit every job.',['A four-day week reduces productivity in most companies.','All industries should immediately adopt a four-day week.','Employees prefer longer meetings.'],'Ijobiy natijalar + tanqid (hamma sohaga mos emas).'],
+   ['to report on an idea and present different views about it',['to persuade businesses to close for a day','to criticise New Zealand companies','to describe a typical working day'],'Xabar + turli qarashlar.']]},
+{id:'s12',l:'B2',ti:'Why we forget dreams',
+t:"Most of us dream several times a night, yet we often wake up with only a vague feeling that something happened, or with no memory at all. Why are dreams so easy to forget?\n\nOne explanation involves a chemical in the brain called noradrenaline, which helps us store memories. During the stage of sleep in which most vivid dreaming happens, levels of this chemical are extremely low. As a result, the brain may simply not be recording what we experience.\n\nAnother factor is timing. People who wake up during or immediately after a dream are far more likely to remember it, which is why an alarm clock sometimes leaves us with a strangely detailed story. If we sleep on, the memory fades within minutes.\n\nResearchers suggest that anyone who wants to remember more should keep a notebook by the bed and write down whatever they can recall the moment they wake, before checking their phone.",
+k:"Why are dreams so easy to forget?",
+q:[['The science of fading dreams',['How alarm clocks work','Nightmares and how to stop them','Why we need eight hours of sleep'],'Matn — nega tushlar unutilishi haqida ilmiy tushuntirish.'],
+   ['Scientists have several explanations for why we forget most of our dreams.',['Most people do not dream at all.','Alarm clocks cause bad dreams.','Noradrenaline makes dreams more vivid.'],'Ikki sabab (kimyoviy modda va vaqt) + maslahat.'],
+   ['to explain a common experience',['to sell a sleep app','to describe a frightening dream','to argue that dreams are not important'],'Hammaga tanish holatni tushuntirish.']]},
+{id:'s13',l:'B2',ti:'The return of vinyl',
+t:"In an age when almost any song can be streamed instantly on a phone, it might seem strange that sales of vinyl records have risen for more than fifteen years in a row. Yet in several countries, vinyl now earns more money than CDs.\n\nWhat explains this unexpected comeback? For many buyers, it is about the experience rather than convenience. Taking a record out of its sleeve, studying the artwork and listening to an album from start to finish feels like a deliberate act, rather than background noise. Collectors also value records as physical objects that can be displayed, swapped or passed on.\n\nInterestingly, a significant number of vinyl buyers admit that they do not own a record player, or rarely use one. For them, a record is more like a souvenir of an artist they love. Whatever the motive, the music industry has welcomed the trend, and some factories now struggle to keep up with demand.",
+k:"For many buyers, it is about the experience rather than convenience.",
+q:[['An old format finds new fans',['Streaming services are closing','Why CDs are better than vinyl','How to repair a record player'],'Eski format qayta mashhur bo‘lmoqda — asosiy g‘oya.'],
+   ['Vinyl records have become popular again because people value the experience and the object.',['Most people now prefer vinyl to streaming.','Vinyl records sound better than any other format.','Record factories are closing down.'],'Sababi — tajriba va jismoniy buyum. “Prefer to streaming” — matnda aytilmagan.'],
+   ['to explain a surprising trend',['to persuade readers to stop streaming','to review a new album','to describe how records are made'],'Kutilmagan trendni tushuntirish.']]},
+{id:'s14',l:'B2',ti:'Urban foxes',
+t:"Foxes were once thought of as creatures of the countryside, but in many European cities they are now a common sight. London alone is estimated to have around ten thousand of them, living in parks, railway embankments and even back gardens.\n\nCities offer foxes several advantages. There is plenty of food, much of it thrown away by humans, and far fewer predators. Gardens with sheds and thick bushes provide safe places to raise cubs. As a result, urban foxes often live in higher numbers than their rural relatives.\n\nNot everyone is happy about their new neighbours. Some residents complain about noise at night, damaged bins and holes dug in lawns. Others enjoy watching them and leave food out deliberately, which wildlife experts discourage because it makes the animals too dependent on people. Most experts agree that the foxes are here to stay, and that learning to live alongside them is the only realistic option.",
+k:"in many European cities they are now a common sight",
+q:[['Wild animals in the city',['Foxes disappear from the countryside','How to protect your garden','The dangers of feeding pets'],'Shahar tulkilari haqida umumiy. Bog‘ni himoya qilish — detal.'],
+   ['Foxes have adapted well to city life, which creates both problems and pleasures for residents.',['Foxes are dangerous and should be removed from cities.','Most people enjoy feeding urban foxes.','Foxes cannot find enough food in cities.'],'Moslashuv + ikki xil munosabat.'],
+   ['to describe a situation and how people react to it',['to persuade people to feed foxes','to give instructions on catching foxes','to complain about London parks'],'Holat va munosabatlar tasviri.']]},
+{id:'s15',l:'B2',ti:'Learning from failure',
+t:"In most schools, mistakes are something to be avoided. Red marks on a page signal what went wrong, and grades reward students who get things right first time. But a growing number of educators argue that this approach may be holding learners back.\n\nResearch in psychology suggests that people often learn more deeply when they struggle with a problem before being shown the solution. The effort of trying, failing and trying again seems to help the brain build stronger connections. Some teachers now deliberately give students challenging tasks at the start of a lesson, before any explanation.\n\nOf course, constant failure can be discouraging. The key, according to supporters of this method, is creating a classroom atmosphere in which mistakes are treated as useful information rather than as a sign of weakness. One school in Finland even holds an annual \"failure day\", when students and teachers share their biggest mistakes and what they learned from them.",
+k:"this approach may be holding learners back",
+q:[['Why mistakes can help us learn',['A Finnish school holiday','Teachers who give bad grades','How to avoid making mistakes'],'Asosiy g‘oya: xatolar o‘rganishga yordam beradi. “Failure day” — faqat misol.'],
+   ['Struggling and making mistakes can lead to deeper learning if they are treated positively.',['Students should be given lower grades.','Failure always makes students lose confidence.','Teachers should never explain anything.'],'Kurash va xato — chuqur o‘rganish, lekin ijobiy muhit kerak.'],
+   ['to challenge a common belief about education',['to describe a holiday in Finland','to criticise lazy students','to explain how grades are calculated'],'Odatiy fikrga qarshi chiqish.']]},
+{id:'s16',l:'B2',ti:'The hidden cost of free apps',
+t:"Many of the most popular apps on our phones cost nothing to download. Social networks, games and maps are all available free of charge. But as the saying goes, if you are not paying for the product, you probably are the product.\n\nMost free apps earn money by collecting information about their users: where they go, what they search for, how long they look at certain posts. This data is used to show highly targeted advertisements, or is sold to other companies. Few people read the long privacy agreements they accept, so many have no idea how much information they are giving away.\n\nSome governments have introduced laws requiring companies to explain clearly what they collect and to allow users to delete their data. Meanwhile, privacy experts recommend checking app permissions regularly and switching off location tracking when it is not needed. Being aware, they say, is the first step towards taking back control.",
+k:"if you are not paying for the product, you probably are the product",
+q:[['What free apps really take from us',['The best free games of the year','Governments ban social networks','How maps help us travel'],'Bepul ilovalar ma’lumotimizni oladi — asosiy g‘oya.'],
+   ['Free apps make money from users\' personal data, so people should be more careful.',['All free apps are illegal.','People read privacy agreements carefully.','Targeted advertisements are always useful.'],'Ma’lumot yig‘ish + ehtiyot choralari.'],
+   ['to inform readers about a problem and how to deal with it',['to advertise a new app','to explain how to design an app','to persuade people to stop using phones'],'Muammo haqida xabardor qilish + maslahat.']]},
+{id:'s17',l:'B2',ti:'Saving a language',
+t:"Of the roughly seven thousand languages spoken in the world today, linguists estimate that nearly half could disappear by the end of this century. When the last speaker of a language dies, a unique way of seeing the world goes with them.\n\nYet some communities are fighting back with remarkable success. In New Zealand, Māori was once in serious decline, with very few children learning it at home. In the 1980s, parents set up \"language nests\", nursery schools where young children spend the whole day hearing and speaking only Māori. Today, the language can be heard on national television and radio, and many government signs are bilingual.\n\nTechnology is also playing a role. Recording projects, online dictionaries and even smartphone keyboards are helping smaller languages survive. Experts stress, however, that technology alone is not enough. A language truly lives only when families choose to use it in everyday life.",
+k:"some communities are fighting back with remarkable success",
+q:[['Bringing languages back to life',['The death of the last speaker','Television in New Zealand','Smartphones replace dictionaries'],'Tillarni qayta tiklash — asosiy g‘oya. TV — detal.'],
+   ['Many languages are in danger, but communities and technology can help them survive.',['Technology alone can save any language.','Māori is no longer spoken in New Zealand.','Half of all languages have already disappeared.'],'Xavf + muvaffaqiyatli tajriba + texnologiya (lekin yetarli emas).'],
+   ['to show how a problem is being tackled',['to teach readers some Māori words','to complain about national television','to argue that small languages are useless'],'Muammoga qanday yechim topilayotganini ko‘rsatish.']]},
+{id:'s18',l:'B2',ti:'Tiny homes',
+t:"For a growing number of people, the dream home is not a large house with a big garden but a single room on wheels. The \"tiny house\" movement, which began in the United States, encourages people to live in homes of less than forty square metres.\n\nSupporters give several reasons for choosing such a small space. Tiny homes cost a fraction of the price of a normal house, allowing owners to live without a large mortgage. They use less energy to heat and light, and many are built with recycled materials. Perhaps most importantly, owners say that having less space forces them to own fewer things and to focus on experiences rather than possessions.\n\nHowever, the lifestyle is not for everyone. Families with children often find tiny homes too cramped, and in many areas, planning laws make it difficult to find a legal place to park one. Some owners have given up after a few years and returned to conventional housing.",
+k:"encourages people to live in homes of less than forty square metres",
+q:[['Living big in a small space',['Why families need larger houses','Planning laws in America','Building with recycled wood'],'Kichik uylarda yashash harakati — asosiy g‘oya.'],
+   ['Tiny homes offer real benefits, but they also have serious disadvantages.',['Everyone should move into a tiny home.','Tiny homes are more expensive than normal houses.','Tiny homes are illegal everywhere.'],'Afzalliklar + kamchiliklar.'],
+   ['to give a balanced view of a lifestyle',['to sell tiny homes','to give building instructions','to criticise people with big houses'],'Muvozanatli ko‘rinish.']]},
+{id:'s19',l:'B2',ti:'Food waste apps',
+t:"Every evening, bakeries, cafés and supermarkets throw away large amounts of perfectly good food simply because it has not been sold. At the same time, many people are looking for cheaper ways to eat. A new generation of apps is trying to connect these two groups.\n\nThe idea is simple. Shops list unsold food at the end of the day at a heavily reduced price, often a third of the original cost. Users reserve a \"surprise bag\" through the app and collect it before closing time. They do not know exactly what they will get, which many say is part of the fun.\n\nOne of the biggest apps claims to have saved more than three hundred million meals since it was launched. Shops benefit too: they recover some of their costs and attract new customers who may return. Critics argue that the apps deal with the symptoms rather than the cause, and that shops should simply produce less. Still, most agree it is a step in the right direction.",
+k:"A new generation of apps is trying to connect these two groups.",
+q:[['Turning leftovers into bargains',['Surprise parties for customers','Why bakeries are closing','Cooking with leftovers at home'],'Ortiqcha ovqatni arzon sotish — asosiy g‘oya.'],
+   ['Apps are helping to reduce food waste by selling unsold food cheaply.',['Shops should stop producing bread.','Surprise bags always contain expensive food.','Food waste is no longer a problem.'],'Ilovalar ortiqcha ovqatni kamaytiradi; tanqid ham bor.'],
+   ['to describe a solution and its advantages and limits',['to advertise one particular app','to give a recipe','to persuade shops to close earlier'],'Yechim + afzallik + cheklov.']]},
+{id:'s20',l:'B2',ti:'The benefits of boredom',
+t:"In a world of endless notifications, many of us reach for our phones the moment we have nothing to do. Waiting for a bus, standing in a queue, even during adverts on television, the empty minutes are quickly filled. But some psychologists believe we may be losing something valuable: the experience of being bored.\n\nStudies suggest that boredom can encourage creativity. In one well-known experiment, participants who first completed a dull task, such as copying numbers from a phone book, later came up with more original ideas than those who had not been bored. The theory is that when the mind has nothing to focus on, it begins to wander, making unexpected connections.\n\nThis does not mean we should seek out boredom all the time. Long periods of it are linked to stress and unhappiness. But allowing ourselves occasional moments without entertainment, experts say, could give our imagination the space it needs.",
+k:"we may be losing something valuable: the experience of being bored",
+q:[['Why doing nothing can be good',['Phones that send too many notifications','Copying numbers from a phone book','The dangers of television adverts'],'Zerikishning foydasi — asosiy g‘oya.'],
+   ['Short periods of boredom may help us become more creative.',['People should be bored as often as possible.','Boredom always causes stress.','Phones make us more creative.'],'Qisqa zerikish ijodkorlikka yordam beradi; uzoq zerikish — zararli.'],
+   ['to suggest a different way of thinking about boredom',['to sell a new phone','to describe a boring job','to warn against creativity'],'Zerikishga boshqacha qarash taklif qilinadi.']]},
+// ================= C1 (90 s) =================
+{id:'s21',l:'C1',ti:'The myth of multitasking',
+t:"Few skills are as widely praised in job advertisements as the ability to multitask. Candidates are expected to juggle emails, phone calls and projects simultaneously, and many of us take pride in doing several things at once. Neuroscience, however, paints a rather less flattering picture.\n\nWhat we experience as multitasking is, in most cases, rapid switching between tasks. Each switch carries a small cost: the brain needs a moment to disengage from one set of rules and load another. Individually, these delays are tiny, but they accumulate. Some studies suggest that habitual task-switching can reduce productivity by as much as forty per cent, while also increasing the number of errors.\n\nIronically, people who consider themselves skilled multitaskers often perform worse on tests of attention than those who prefer to focus on one thing at a time, perhaps because they are more easily distracted by irrelevant information. The practical lesson seems clear: grouping similar tasks, turning off notifications and working in focused blocks may achieve more than any attempt to do everything at once.",
+k:"What we experience as multitasking is, in most cases, rapid switching between tasks.",
+q:[['Doing less to achieve more',['Why employers need multitaskers','How the brain stores rules','Writing the perfect job advertisement'],'Asosiy g‘oya: bitta ishga e’tibor ko‘proq natija beradi. Ish e’lonlari — kirish, tuzoq.'],
+   ['Multitasking is less effective than people believe, and focusing on one task is usually better.',['Skilled multitaskers have better attention than others.','Task-switching has no real effect on productivity.','Employers should stop advertising jobs.'],'“However” va ilmiy dalillar mashhur fikrni rad etadi.'],
+   ['to challenge a popular belief using scientific evidence',['to help readers write a CV','to describe a typical office day','to praise people who multitask'],'Ilmiy dalil bilan mashhur e’tiqodga qarshi chiqish.']]},
+{id:'s22',l:'C1',ti:'Rewilding',
+t:"For much of the twentieth century, conservation meant protecting what remained: fencing off rare habitats and carefully managing them to keep them unchanged. In recent decades, a more ambitious approach known as rewilding has gained ground. Rather than preserving landscapes as they are, rewilding seeks to restore natural processes and then, crucially, to step back.\n\nIn practice, this can involve reintroducing species that once played a key role in an ecosystem. The return of wolves to Yellowstone National Park in the 1990s is the best-known example. By keeping deer populations moving, the wolves allowed trees along riverbanks to recover, which in turn stabilised the banks and created habitats for birds and beavers.\n\nRewilding is not without controversy. Farmers fear for their livestock, and some critics argue that the effects in Yellowstone have been exaggerated. There are also questions about which point in history a landscape should be restored to. Nevertheless, supporters maintain that, in an era of rapid biodiversity loss, allowing nature to repair itself may be one of the most cost-effective tools available.",
+k:"Rather than preserving landscapes as they are, rewilding seeks to restore natural processes and then, crucially, to step back.",
+q:[['Letting nature take the lead',['The history of Yellowstone National Park','Farmers protect their animals','Fences that save rare plants'],'Rewilding — tabiatga yo‘l berish. Yellowstone — faqat misol.'],
+   ['Rewilding is a promising but debated approach that restores natural processes rather than preserving landscapes unchanged.',['Wolves should be reintroduced to every national park.','Traditional conservation has completely failed.','Rewilding has no critics.'],'Yangi yondashuv + bahs + tarafdorlar fikri.'],
+   ['to explain a new approach and discuss its strengths and weaknesses',['to persuade farmers to keep wolves','to describe a holiday in Yellowstone','to criticise all conservation work'],'Tushuntirish + kuchli/zaif tomonlar.']]},
+{id:'s23',l:'C1',ti:'The placebo puzzle',
+t:"It has long been known that patients sometimes feel better after taking a pill containing nothing but sugar, provided they believe it is real medicine. This placebo effect has traditionally been treated as a nuisance: something that clinical trials must control for in order to show that a new drug genuinely works.\n\nIncreasingly, though, researchers are taking the effect seriously in its own right. Brain scans have shown that placebos can trigger the release of the body's natural painkillers, and the size of the effect appears to depend on surprisingly superficial factors. Larger pills tend to work better than smaller ones, injections better than tablets, and expensive treatments better than cheap ones.\n\nPerhaps most puzzling of all are so-called open-label placebos. In several studies, patients with conditions such as chronic back pain were told openly that they were receiving an inactive pill, yet many still reported significant improvement. This raises intriguing questions about the role of ritual and expectation in healing, and has led some doctors to wonder whether the power of the placebo could be harnessed ethically, without any deception at all.",
+k:"researchers are taking the effect seriously in its own right",
+q:[['The surprising power of belief',['Why sugar is bad for patients','How new drugs are tested','Expensive medicine is always better'],'Asosiy g‘oya: ishonch kuchi (placebo). Dori sinovlari — kirish qismi.'],
+   ['The placebo effect, once seen as a problem, is now being studied as a real and puzzling phenomenon.',['Placebos are more effective than all real medicines.','Doctors should lie to their patients.','Placebos only work on back pain.'],'Ilgari “nuisance”, endi jiddiy tadqiqot ob’ekti.'],
+   ['to explore a scientific mystery and its possible implications',['to advertise a new painkiller','to warn people against taking pills','to describe how sugar pills are made'],'Ilmiy jumboqni o‘rganish.']]},
+{id:'s24',l:'C1',ti:'Cities of fifteen minutes',
+t:"Imagine being able to reach your workplace, a doctor, a park, a school and a supermarket within a quarter of an hour on foot or by bicycle. This is the vision behind the \"fifteen-minute city\", a planning concept that has attracted enormous attention since the mayor of Paris adopted it as a central policy.\n\nProponents argue that such neighbourhoods would cut traffic and pollution, strengthen local businesses and give residents back time currently lost to commuting. The pandemic, which forced millions to spend more time close to home, made many people acutely aware of what their own neighbourhoods lacked.\n\nThe idea has also provoked fierce opposition, some of it based on misunderstanding. In several cities, rumours spread online that residents would be fined for leaving their zones, a claim that planners have repeatedly denied. More serious critics point out that the model is far easier to apply in dense, historic European centres than in sprawling suburbs designed around the car, and warn that improved neighbourhoods could push up rents and force out the very residents they were meant to serve.",
+k:"This is the vision behind the \"fifteen-minute city\"",
+q:[['A planning idea that divides opinion',['Paris bans cars completely','Fines for leaving your neighbourhood','Life during the pandemic'],'Asosiy g‘oya: kontseptsiya va unga turli munosabat. Jarimalar — mish-mish (tuzoq).'],
+   ['The fifteen-minute city offers clear benefits but faces both misunderstanding and genuine criticism.',['Residents of fifteen-minute cities are fined for travelling.','The concept works equally well in every city.','The pandemic made the idea unpopular.'],'Afzalliklar + noto‘g‘ri tushunish + jiddiy tanqid.'],
+   ['to examine a concept and the debate surrounding it',['to persuade readers to move to Paris','to spread a rumour about fines','to describe a typical commute'],'Kontseptsiya va bahsni tahlil qilish.']]},
+{id:'s25',l:'C1',ti:'The ethics of de-extinction',
+t:"Thanks to advances in genetic engineering, the idea of bringing extinct species back to life has moved from science fiction to serious scientific discussion. Projects are already under way to create animals resembling the woolly mammoth and the passenger pigeon by editing the genes of their closest living relatives.\n\nAdvocates argue that de-extinction could help restore damaged ecosystems; mammoth-like elephants, for instance, might trample snow and knock down trees in the Arctic, helping to keep the frozen ground from thawing. They also suggest that the technology developed along the way could help endangered species today.\n\nCritics, however, raise a number of objections. The animals produced would not be true mammoths but hybrids, raised without parents of their own kind to teach them how to behave. Some ecologists worry that the habitats these creatures once occupied no longer exist. Perhaps the most serious concern is a moral one: if extinction comes to be seen as reversible, governments and companies may feel less pressure to protect species that are still alive. Money spent on reviving the past, they argue, would be better spent on saving the present.",
+k:"the idea of bringing extinct species back to life has moved from science fiction to serious scientific discussion",
+q:[['Should we bring back lost species?',['How mammoths lived in the Arctic','Science fiction films about animals','Saving the passenger pigeon\'s habitat'],'Asosiy savol: yo‘qolgan turlarni qaytarish kerakmi — bahs.'],
+   ['Reviving extinct species is now technically possible, but it raises serious scientific and ethical doubts.',['Woolly mammoths have already been brought back to life.','All scientists support de-extinction.','Endangered species no longer need protection.'],'Imkoniyat + tarafdorlar + jiddiy e’tirozlar.'],
+   ['to present arguments for and against a controversial technology',['to describe the life of mammoths','to advertise a genetics company','to explain how to edit genes'],'Munozarali texnologiya haqida for/against.']]},
+{id:'s26',l:'C1',ti:'Why we procrastinate',
+t:"Procrastination is often dismissed as simple laziness or poor time management. Yet psychologists who study the habit increasingly argue that it has less to do with time than with emotion. According to this view, we delay tasks not because we cannot organise our schedules, but because the tasks themselves make us feel anxious, bored, insecure or overwhelmed.\n\nPutting something off provides immediate relief from these unpleasant feelings, which is precisely why the habit is so hard to break: the brain learns that avoidance is rewarded. Unfortunately, the relief is short-lived, and the task usually returns, now accompanied by guilt and greater time pressure.\n\nIf procrastination is an emotional problem, then purely practical solutions, such as more detailed to-do lists, are unlikely to work on their own. Researchers instead recommend strategies that address the feelings involved: breaking a daunting task into a very small first step, being kind rather than critical towards oneself after a lapse, and focusing on the next action rather than on the overwhelming whole. Self-forgiveness, studies suggest, actually reduces procrastination the next time.",
+k:"it has less to do with time than with emotion",
+q:[['A problem of feelings, not time',['The perfect to-do list','Lazy people and their habits','Planning your weekly schedule'],'Asosiy g‘oya: kechiktirish — vaqt emas, his-tuyg‘u muammosi. To-do list — inkor qilingan yechim.'],
+   ['Procrastination is mainly caused by negative emotions, so solutions should focus on feelings.',['Procrastinators are simply lazy.','Detailed to-do lists are the best solution.','People should be strict and critical with themselves.'],'Emotsional sabab + emotsional yechimlar.'],
+   ['to offer a new explanation of a common problem and suggest solutions',['to criticise lazy students','to sell a planning app','to describe a psychologist\'s career'],'Yangi izoh + yechimlar.']]},
+{id:'s27',l:'C1',ti:'Translation machines',
+t:"Machine translation has improved so dramatically in recent years that some commentators have predicted the end of language learning altogether. Why spend years mastering Spanish, they ask, when an app can translate a conversation almost instantly?\n\nThere is no doubt that the technology is impressive. For routine tasks such as reading a menu, booking a hotel or understanding the gist of a news article, it is often more than adequate. Businesses increasingly rely on it for first drafts of documents, which human translators then revise.\n\nYet many linguists remain sceptical that machines will make human language skills redundant. Language is not merely a code for exchanging information; it carries humour, irony, politeness and cultural references that software still frequently misreads. More fundamentally, learning a language changes the learner. It builds relationships, deepens understanding of another culture and, according to a growing body of research, may even help protect the brain against age-related decline. Seen in this light, the question is not whether machines can translate, but whether translation was ever the main reason for learning a language in the first place.",
+k:"many linguists remain sceptical that machines will make human language skills redundant",
+q:[['Will apps replace language learning?',['How to order food abroad','The history of Spanish','Businesses fire their translators'],'Asosiy savol: ilovalar til o‘rganishni almashtiradimi. Menyu — misol.'],
+   ['Despite impressive machine translation, learning languages remains valuable for reasons beyond translation.',['Language learning is no longer necessary.','Machine translation is useless for most tasks.','Human translators no longer revise documents.'],'Texnologiya kuchli, lekin til o‘rganish qadri boshqa sabablarda.'],
+   ['to argue that a popular prediction is mistaken',['to advertise a translation app','to teach readers basic Spanish','to describe how software is built'],'Mashhur bashoratga qarshi argument.']]},
+{id:'s28',l:'C1',ti:'The quiet strength of introverts',
+t:"Many modern workplaces and classrooms seem designed with extroverts in mind. Open-plan offices, brainstorming sessions and constant group work reward those who think out loud and enjoy being the centre of attention. Quieter individuals, by contrast, are frequently described as shy, unambitious or lacking leadership potential.\n\nA growing body of research challenges this assumption. Introversion, psychologists stress, is not the same as shyness; it describes a preference for environments with less stimulation, not a fear of social contact. Introverts often excel at sustained concentration, careful listening and independent problem-solving. Some studies have even found that introverted leaders can be more effective when managing proactive teams, because they are more willing to let others' ideas develop.\n\nNone of this suggests that one personality type is superior. The most successful organisations, researchers argue, are those that create space for both: quiet areas alongside collaborative ones, written channels for contributing ideas as well as spoken meetings, and recognition for reflection as well as enthusiasm. Valuing different temperaments, in other words, is not merely fair but makes practical sense.",
+k:"A growing body of research challenges this assumption.",
+q:[['Valuing the quiet ones',['Open-plan offices are the future','How to cure shyness','Why extroverts make the best leaders'],'Asosiy g‘oya: introvertlarni qadrlash. Ochiq ofislar — muammoning bir qismi, tuzoq.'],
+   ['Introverts have valuable strengths, and organisations benefit from supporting different personalities.',['Introverts are better than extroverts in every way.','Introversion is simply another word for shyness.','Group work should be banned in schools.'],'Introvertlarning kuchi + ikkalasiga joy berish.'],
+   ['to correct a misconception and recommend a more balanced approach',['to criticise extroverted people','to describe a psychologist\'s experiment in detail','to advertise office furniture'],'Noto‘g‘ri tushunchani tuzatish + muvozanatli yondashuv.']]},
+{id:'s29',l:'C1',ti:'The paradox of choice',
+t:"Common sense suggests that more choice is always better. If a supermarket offers fifty types of jam rather than five, surely every customer is more likely to find exactly what they want? A famous experiment conducted in a Californian grocery store pointed to a different conclusion.\n\nShoppers who were shown a display of twenty-four jams were more likely to stop and look, but far less likely to buy anything than those shown only six. The researchers concluded that an overwhelming range of options can lead to decision paralysis. Even when people do choose, a wide selection may leave them less satisfied, because they keep wondering whether one of the alternatives would have been better.\n\nLater studies have shown that the effect is not universal; it depends on factors such as how much the person already knows about the product and how clearly the options are organised. Nonetheless, the idea has influenced everything from restaurant menus to pension plans, many of which now deliberately limit the number of options or offer a sensible default for those who would rather not decide at all.",
+k:"an overwhelming range of options can lead to decision paralysis",
+q:[['When more becomes less',['The best jam in California','How to design a menu','Pension plans for beginners'],'Asosiy g‘oya: ko‘p tanlov kamroq qoniqish beradi. Menu, pension — qo‘llanish misollari.'],
+   ['Having too many options can make decisions harder and reduce satisfaction, though not in every case.',['People always buy more when they have more choice.','Supermarkets should only sell one type of jam.','The jam experiment has been proved completely wrong.'],'Paradoks + cheklov (har doim emas).'],
+   ['to explain a counter-intuitive idea and its influence',['to advertise a supermarket','to give advice on making jam','to complain about restaurant menus'],'Kutilmagan g‘oyani va uning ta’sirini tushuntirish.']]},
+{id:'s30',l:'C1',ti:'Underground farms',
+t:"Beneath the busy streets of south London, in a network of tunnels originally built as air-raid shelters during the Second World War, rows of salad leaves and herbs are growing without a single ray of sunlight. The farm is one of a number of so-called vertical farms appearing in cities around the world.\n\nThe method relies on hydroponics, in which plants grow in nutrient-rich water instead of soil, under carefully controlled LED lighting. Because the environment is sealed, crops can be grown all year round without pesticides, using a fraction of the water required by conventional agriculture. Being located in the heart of the city also means produce can reach restaurants within hours of being harvested, drastically reducing transport emissions.\n\nThe approach does have limitations. The energy needed to power the lights and climate control is considerable, and unless it comes from renewable sources, the environmental benefits may be smaller than they appear. So far, vertical farms have also proved economical only for high-value, fast-growing crops; staple foods such as wheat or rice remain firmly in the fields. Even so, as cities grow and climates become less predictable, many see such farms as a valuable complement to traditional agriculture rather than a replacement.",
+k:"The farm is one of a number of so-called vertical farms appearing in cities around the world.",
+q:[['Farming without sunlight',['Air-raid shelters in the war','The end of traditional agriculture','Restaurants in south London'],'Asosiy g‘oya: quyoshsiz shahar fermalari. Urush boshpanalari — joy haqida detal; “end of agriculture” — matnda inkor qilingan.'],
+   ['Vertical farms have important advantages but also limits, so they will complement rather than replace normal farming.',['Vertical farms will soon produce most of the world\'s wheat.','Vertical farms use more water than traditional farms.','Underground farming has no environmental costs.'],'Afzalliklar + cheklovlar + “complement, not replacement”.'],
+   ['to describe an innovation and assess its potential',['to advertise a London restaurant','to explain the history of the war','to persuade farmers to move underground'],'Innovatsiya tavsifi va baholash.']]}
+];
+
+var LGN = ['Bronza', 'Kumush', 'Oltin', 'Olmos'], LGC = ['#b45309', '#64748b', '#d97706', '#06b6d4'];
+function shuffleArr(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function nrmTok(s) { return String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[^a-z0-9'\s-]/g, ' ').replace(/-/g, ' ').split(/\s+/).filter(Boolean); }
+function nrmFlat(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+/* word-level comparison (LCS) — returns [{w, st:'ok'|'bad'|'miss'|'extra'}] for display */
+function wordDiff(target, given) {
+  var a = nrmTok(target), b = nrmTok(given), T = String(target).split(/\s+/), n = a.length, m = b.length, L = [];
+  for (var i = 0; i <= n; i++) { L[i] = []; for (var j = 0; j <= m; j++) L[i][j] = 0; }
+  for (i = n - 1; i >= 0; i--) for (j = m - 1; j >= 0; j--) L[i][j] = a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  var out = [], ok = 0; i = 0; j = 0;
+  while (i < n && j < m) { if (a[i] === b[j]) { out.push({ w: T[i] || a[i], st: 'ok' }); ok++; i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) { out.push({ w: T[i] || a[i], st: 'miss' }); i++; } else { out.push({ w: b[j], st: 'extra' }); j++; } }
+  while (i < n) { out.push({ w: T[i] || a[i], st: 'miss' }); i++; } while (j < m) { out.push({ w: b[j], st: 'extra' }); j++; }
+  return { parts: out, ok: ok, total: n, exact: ok === n && m === n };
+}
+function drillFinish(kind, right, total, el) {
+  call('drillDone', { studentId: S.student.id, code: S.code, kind: kind, right: right, total: total }).then(function (r) {
+    if (r.profile) S.prof = r.profile; if (r.badges && r.badges.length) badgeToast(r.badges);
+    var x = el && $('#dr-xp'); if (x) x.innerHTML = r.xp ? '+' + r.xp + ' XP · haftalik liga hisobiga' : 'Bugungi mashq XP limiti to\'ldi (15 XP) — mashq qilishda davom eting!';
+  }).catch(function () {});
+}
+/* ---------------- Dictation ---------------- */
+var DC = null;
+function renderDict() {
+  var lv = store('mfa_dict_lv') || 'B1';
+  shell('<div class="h1">🎧 Diktant</div><p class="sub">Gapni, raqamni yoki harflab aytilgan ismni eshiting va aynan yozing. Listening Part 2 va Part 6 dagi imlo xatolarini kamaytiradi.</p>' +
+    '<div class="card pad dr-start"><b>Darajani tanlang</b><div class="row" style="gap:8px;margin:12px 0 4px">' + ['B1', 'B2', 'C1'].map(function (l) { return '<button class="chip' + (l === lv ? ' on' : '') + '" data-dl="' + l + '">' + l + '</button>'; }).join('') + '</div>' +
+    '<div class="muted small">Har mashqda 10 ta: 6 ta gap, 2 ta raqam, 2 ta harflab aytilgan ism. Har birini 3 martagacha tinglash mumkin (ikkinchisi sekinroq).</div>' +
+    '<button class="btn" id="dc-go" style="margin-top:16px;padding:13px 22px">▶ Boshlash</button>' + (window.speechSynthesis ? '' : '<div class="demo" style="margin-top:12px">Bu brauzerda ovoz yo\'q — Chrome yoki Edge da oching.</div>') + '</div>');
+  $$('[data-dl]').forEach(function (b) { b.onclick = function () { lv = b.getAttribute('data-dl'); store('mfa_dict_lv', lv); $$('[data-dl]').forEach(function (x) { x.classList.toggle('on', x === b); }); }; });
+  $('#dc-go').onclick = function () {
+    var sent = shuffleArr(DICT.filter(function (d) { return d.t === 'sent' && d.l === lv; })).slice(0, 6);
+    var num = shuffleArr(DICT.filter(function (d) { return d.t === 'num'; })).slice(0, 2), sp = shuffleArr(DICT.filter(function (d) { return d.t === 'spell'; })).slice(0, 2);
+    DC = { lv: lv, items: sent.concat(num, sp), i: 0, res: [] }; dcStep();
+  };
+}
+function dcSay(it, n) { var u = speak(it.say || it.s); if (u) u.rate = n >= 2 ? 0.7 : (it.t === 'spell' ? 0.8 : 0.88); }
+function dcStep() {
+  var it = DC.items[DC.i]; if (!it) return dcEnd();
+  var plays = 0, kindTxt = it.t === 'sent' ? 'Gapni eshiting va aynan yozing.' : it.q;
+  shell('<div class="row" style="justify-content:space-between;align-items:center"><div class="h1" style="margin:0">🎧 Diktant · ' + DC.lv + '</div><button class="btn ghost sm" id="dc-x">✕ Chiqish</button></div>' +
+    '<div class="dots" style="margin:16px 0">' + DC.items.map(function (x, i) { var r = DC.res[i]; return '<i class="' + (r ? (r.ok ? 'ok' : 'bad') : (i === DC.i ? 'cur' : '')) + '"></i>'; }).join('') + '</div>' +
+    '<div class="card pad dr-card"><div class="muted small">' + (DC.i + 1) + ' / ' + DC.items.length + ' · ' + (it.t === 'sent' ? 'Gap' : it.t === 'num' ? 'Raqam' : 'Harflab aytilgan so\'z') + '</div><b style="font-size:18px;display:block;margin:6px 0 14px">' + esc(kindTxt) + '</b>' +
+    '<button class="dr-play" id="dc-play"><span>▶</span></button><div class="muted small" id="dc-pl">Tinglash uchun bosing · 3 marta</div>' +
+    '<input class="input dr-in" id="dc-in" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + (it.t === 'sent' ? 'Eshitgan gapingizni yozing…' : 'Javob…') + '">' +
+    '<div id="dc-fb"></div><div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" id="dc-ok">Tekshirish</button></div></div>');
+  var inp = $('#dc-in'), done = false;
+  $('#dc-x').onclick = function () { try { speechSynthesis.cancel(); } catch (e) {} DC = null; go('dict'); };
+  $('#dc-play').onclick = function () { if (plays >= 3) return; plays++; dcSay(it, plays); $('#dc-pl').textContent = plays >= 3 ? 'Tinglash tugadi' : (3 - plays) + ' marta qoldi' + (plays === 1 ? ' · keyingisi sekinroq' : ''); if (plays >= 3) $('#dc-play').disabled = true; inp.focus(); };
+  var check = function () {
+    if (done) { DC.i++; return dcStep(); }
+    var v = inp.value.trim(); if (!v) return toast('Avval javob yozing', true);
+    done = true; try { speechSynthesis.cancel(); } catch (e) {}
+    var ok, html;
+    if (it.t === 'sent') { var d = wordDiff(it.s, v); ok = d.exact; DC.res[DC.i] = { ok: ok, acc: d.total ? d.ok / d.total : 0, it: it, v: v };
+      html = '<div class="dr-diff">' + d.parts.map(function (p) { return '<span class="w ' + p.st + '">' + esc(p.w) + '</span>'; }).join(' ') + '</div>' + (ok ? '' : '<div class="small" style="margin-top:6px"><span class="muted">To\'g\'ri:</span> <b>' + esc(it.s) + '</b></div>');
+    } else { var alts = [it.s].concat(it.a || []); ok = alts.some(function (a) { return nrmFlat(a) === nrmFlat(v); }); DC.res[DC.i] = { ok: ok, acc: ok ? 1 : 0, it: it, v: v };
+      html = '<div class="small">' + (ok ? '' : '<span class="muted">To\'g\'ri:</span> <b>' + esc(it.s) + '</b> · ') + '<span class="muted">Aytilgan:</span> “' + esc(it.say) + '”</div>'; }
+    inp.disabled = true;
+    $('#dc-fb').innerHTML = '<div class="dr-fb ' + (ok ? 'ok' : 'bad') + '"><b>' + (ok ? '✓ To\'g\'ri!' : '✗ Xato bor') + '</b>' + html + '</div>';
+    $('#dc-ok').textContent = DC.i + 1 < DC.items.length ? 'Keyingi →' : 'Natija';
+  };
+  $('#dc-ok').onclick = check; inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') check(); });
+  setTimeout(function () { $('#dc-play') && $('#dc-play').click(); }, 350);
+}
+function dcEnd() {
+  var right = DC.res.filter(function (r) { return r.ok; }).length, tot = DC.res.length, acc = Math.round(DC.res.reduce(function (a, r) { return a + r.acc; }, 0) / Math.max(1, tot) * 100);
+  var bad = DC.res.filter(function (r) { return !r.ok; });
+  shell('<div class="h1">🎧 Diktant natijasi</div><div class="card pad dr-sum"><div class="dr-big">' + right + '<span>/' + tot + '</span></div><div><b>So\'zlar aniqligi: ' + acc + '%</b><div class="muted small" id="dr-xp">XP hisoblanmoqda…</div></div></div>' +
+    (bad.length ? '<div class="grp-h"><b>Xatolar ustida ishlang</b></div>' + bad.map(function (r) { return '<div class="card pad" style="margin-bottom:10px"><div class="small muted">Siz yozdingiz: <s>' + esc(r.v) + '</s></div><b>' + esc(r.it.s) + '</b></div>'; }).join('') : '<div class="demo" style="margin-top:14px">🎉 Hammasi to\'g\'ri! Keyingi safar yuqoriroq darajani sinab ko\'ring.</div>') +
+    '<div class="row" style="margin-top:16px;gap:10px"><button class="btn" id="dr-again">↻ Yana 10 ta</button><button class="btn ghost" data-v2="home">Bosh sahifa</button></div>');
+  $('#dr-again').onclick = function () { go('dict'); setTimeout(function () { var b = $('#dc-go'); if (b) b.click(); }, 30); };
+  $$('[data-v2]').forEach(function (b) { b.onclick = function () { go(b.getAttribute('data-v2')); }; });
+  drillFinish('dict', right, tot, true); DC = null;
+}
+/* ---------------- Error hunt ---------------- */
+var EH = null;
+function renderErrs() {
+  shell('<div class="h1">🔎 Xatoni top</div><p class="sub">Gapdagi xato so\'zni bosing, keyin to\'g\'ri variantni tanlang. Writing va Speaking\'da eng ko\'p uchraydigan xatolar.</p>' +
+    '<div class="two"><div class="card pad eh-mode" id="eh-gen"><div style="font-size:30px">📚</div><b style="font-size:17px">Umumiy xatolar</b><div class="muted small">O\'zbek o\'quvchilari eng ko\'p qiladigan ' + ERRS.length + ' ta xato · har safar 10 ta</div><span class="btn sm" style="margin-top:12px">Boshlash →</span></div>' +
+    '<div class="card pad eh-mode" id="eh-my"><div style="font-size:30px">🤖</div><b style="font-size:17px">Mening xatolarim</b><div class="muted small">AI sizning writing va speaking ishlaringizda topgan xatolar</div><span class="btn sm ghost" style="margin-top:12px">Ochish →</span></div></div>');
+  $('#eh-gen').onclick = function () { EH = { mode: 'gen', items: shuffleArr(ERRS).slice(0, 10), i: 0, res: [] }; ehStep(); };
+  $('#eh-my').onclick = function () {
+    loading('Xatolaringiz yuklanmoqda…');
+    call('myMistakes', { studentId: S.student.id, code: S.code }).then(function (r) {
+      if (!r.list.length) { shell('<div class="h1">🤖 Mening xatolarim</div><div class="card pad center" style="min-height:220px"><div style="font-size:40px">📝</div><b>Hali shaxsiy xatolar yo\'q</b><div class="muted" style="max-width:460px">Writing yoki Speaking topshiring — AI tahlilidagi xatolaringiz shu yerga yig\'iladi va ularni mashq qilasiz.</div><div class="row" style="justify-content:center;gap:10px"><button class="btn" data-v2="practice:writing">Writing mashqi</button><button class="btn ghost" data-v2="errs">Ortga</button></div></div>'); $$('[data-v2]').forEach(function (b) { b.onclick = function () { go(b.getAttribute('data-v2')); }; }); return; }
+      EH = { mode: 'my', items: shuffleArr(r.list).slice(0, 10), i: 0, res: [] }; ehStep();
+    }).catch(function (e) { fail(e); go('errs'); });
+  };
+}
+function ehToks(t) { return String(t).split(/\s+/); }
+function ehStep() {
+  var it = EH.items[EH.i]; if (!it) return ehEnd();
+  var head = '<div class="row" style="justify-content:space-between;align-items:center"><div class="h1" style="margin:0">🔎 ' + (EH.mode === 'my' ? 'Mening xatolarim' : 'Xatoni top') + '</div><button class="btn ghost sm" id="eh-x">✕ Chiqish</button></div>' +
+    '<div class="dots" style="margin:16px 0">' + EH.items.map(function (x, i) { var r = EH.res[i]; return '<i class="' + (r ? (r.ok ? 'ok' : 'bad') : (i === EH.i ? 'cur' : '')) + '"></i>'; }).join('') + '</div>';
+  if (EH.mode === 'my') {
+    var opts = shuffleArr([it.right, it.wrong]);
+    shell(head + '<div class="card pad dr-card"><div class="muted small">' + (EH.i + 1) + ' / ' + EH.items.length + ' · AI sizning ishingizda topgan</div><b style="font-size:18px;display:block;margin:6px 0 16px">Qaysi variant to\'g\'ri?</b>' +
+      '<div class="eh-opts">' + opts.map(function (o, i) { return '<button class="opt" data-eo="' + i + '">' + esc(o) + '</button>'; }).join('') + '</div><div id="eh-fb"></div><div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" id="eh-nx" disabled>Keyingi →</button></div></div>');
+    $$('[data-eo]').forEach(function (b) { b.onclick = function () {
+      if (EH.res[EH.i]) return; var ok = opts[+b.getAttribute('data-eo')] === it.right; EH.res[EH.i] = { ok: ok, it: it };
+      $$('[data-eo]').forEach(function (x) { var o = opts[+x.getAttribute('data-eo')]; x.classList.add(o === it.right ? 'right' : (x === b ? 'wrong' : 'dim')); });
+      $('#eh-fb').innerHTML = '<div class="dr-fb ' + (ok ? 'ok' : 'bad') + '"><b>' + (ok ? '✓ To\'g\'ri!' : '✗ Bu xato edi') + '</b><div class="small"><s>' + esc(it.wrong) + '</s> → <b>' + esc(it.right) + '</b></div>' + (it.why ? '<div class="small muted" style="margin-top:4px">💡 ' + esc(it.why) + '</div>' : '') + '</div>';
+      $('#eh-nx').disabled = false;
+    }; });
+  } else {
+    var toks = ehToks(it.t), badT = nrmTok(it.bad), idx = [];
+    var tk = toks.map(function (t) { return nrmTok(t)[0] || ''; });
+    for (var s0 = 0; s0 < tk.length; s0++) { var okk = true; for (var k = 0; k < badT.length; k++) if (tk[s0 + k] !== badT[k]) { okk = false; break; } if (okk) { for (k = 0; k < badT.length; k++) idx.push(s0 + k); break; } }
+    var stage = 1, tapOk = null;
+    shell(head + '<div class="card pad dr-card"><div class="muted small">' + (EH.i + 1) + ' / ' + EH.items.length + '</div><b style="font-size:16px;display:block;margin:6px 0 12px" id="eh-q">1-qadam: xato so\'zni bosing</b>' +
+      '<div class="eh-sent">' + toks.map(function (t, i) { return '<button class="eh-w" data-ew="' + i + '">' + esc(t) + '</button>'; }).join(' ') + '</div>' +
+      '<div id="eh-opts"></div><div id="eh-fb"></div><div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" id="eh-nx" disabled>Keyingi →</button></div></div>');
+    $$('[data-ew]').forEach(function (b) { b.onclick = function () {
+      if (stage !== 1) return; stage = 2; var i = +b.getAttribute('data-ew'); tapOk = idx.indexOf(i) >= 0;
+      $$('[data-ew]').forEach(function (x) { var j = +x.getAttribute('data-ew'); if (idx.indexOf(j) >= 0) x.classList.add('bad'); else if (x === b) x.classList.add('miss'); });
+      $('#eh-q').textContent = (tapOk ? '✓ Topdingiz! ' : '✗ Xato boshqa joyda edi. ') + '2-qadam: to\'g\'risini tanlang';
+      var op = shuffleArr(it.o);
+      $('#eh-opts').innerHTML = '<div class="eh-opts">' + op.map(function (o, k2) { return '<button class="opt" data-eo="' + k2 + '">' + esc(o) + '</button>'; }).join('') + '</div>';
+      $$('[data-eo]').forEach(function (c) { c.onclick = function () {
+        if (stage !== 2) return; stage = 3; var fixOk = op[+c.getAttribute('data-eo')] === it.fix, ok = tapOk && fixOk; EH.res[EH.i] = { ok: ok, it: it };
+        $$('[data-eo]').forEach(function (x) { var o = op[+x.getAttribute('data-eo')]; x.classList.add(o === it.fix ? 'right' : (x === c ? 'wrong' : 'dim')); });
+        var fixed = it.fix === '(nothing)' ? it.t.replace(it.bad, '').replace(/\s+,/g, ',').replace(/\s{2,}/g, ' ') : it.t.replace(it.bad, it.fix);
+        $('#eh-fb').innerHTML = '<div class="dr-fb ' + (ok ? 'ok' : 'bad') + '"><b>' + (ok ? '✓ Zo\'r!' : (fixOk ? '◐ Yarim to\'g\'ri' : '✗ Xato')) + '</b><div class="small">' + esc(fixed) + '</div><div class="small muted" style="margin-top:4px">💡 ' + esc(it.why) + '</div></div>';
+        $('#eh-nx').disabled = false;
+      }; });
+    }; });
+  }
+  $('#eh-x').onclick = function () { EH = null; go('errs'); };
+  $('#eh-nx').onclick = function () { EH.i++; ehStep(); };
+}
+function ehEnd() {
+  var right = EH.res.filter(function (r) { return r.ok; }).length, tot = EH.res.length, mode = EH.mode;
+  var bad = EH.res.filter(function (r) { return !r.ok; });
+  shell('<div class="h1">🔎 Natija</div><div class="card pad dr-sum"><div class="dr-big">' + right + '<span>/' + tot + '</span></div><div><b>' + (right === tot ? 'Mukammal! 🎉' : right >= tot * 0.6 ? 'Yaxshi natija!' : 'Mashq qilishda davom eting') + '</b><div class="muted small" id="dr-xp">XP hisoblanmoqda…</div></div></div>' +
+    (bad.length ? '<div class="grp-h"><b>Eslab qoling</b></div>' + bad.map(function (r) { var it = r.it; return '<div class="card pad" style="margin-bottom:10px">' + (mode === 'my' ? '<s class="muted">' + esc(it.wrong) + '</s> → <b>' + esc(it.right) + '</b>' : '<s class="muted">' + esc(it.bad) + '</s> → <b>' + esc(it.fix) + '</b><div class="small muted">' + esc(it.t) + '</div>') + (it.why ? '<div class="small" style="margin-top:4px">💡 ' + esc(it.why) + '</div>' : '') + '</div>'; }).join('') : '') +
+    '<div class="row" style="margin-top:16px;gap:10px"><button class="btn" data-v2="errs">↻ Yana</button><button class="btn ghost" data-v2="home">Bosh sahifa</button></div>');
+  $$('[data-v2]').forEach(function (b) { b.onclick = function () { go(b.getAttribute('data-v2')); }; });
+  drillFinish('err', right, tot, true); EH = null;
+}
+/* ---------------- Speed reading ---------------- */
+var SR = null, SRT = { B1: 60, B2: 70, C1: 75 }, SRM = [['easy', 15, '🐢 Oson', '+15 s'], ['std', 0, '🎯 Standart', ''], ['hard', -15, '🔥 Qiyin', '−15 s']];
+function srAdd() { var m = store('mfa_speed_md') || 'std'; return SRM.filter(function (x) { return x[0] === m; })[0][1]; }
+function srDone() { var d = store('mfa_speed'); return d && typeof d === 'object' ? d : {}; }
+function srWords(t) { return String(t).split(/\s+/).filter(Boolean).length; }
+function renderSpeed() {
+  var lv = store('mfa_speed_lv') || 'B1', add = srAdd(), md = store('mfa_speed_md') || 'std', dn = srDone();
+  var lvBtn = function (l) { var n = SPEED.filter(function (x) { return x.l === l && dn[x.id]; }).length; return '<button data-sl="' + l + '"' + (l === lv ? ' class="on"' : '') + '><b>' + l + '</b><span class="small muted">' + (SRT[l] + add) + ' soniya · ' + n + '/10 o\'qilgan</span></button>'; };
+  var list = SPEED.filter(function (x) { return x.l === lv; });
+  shell('<div class="h1">⚡ Tezkor o\'qish</div><p class="sub">Matn ' + (SRT[lv] + add) + ' soniya ko\'rinadi, keyin yopiladi. So\'ng sarlavha, asosiy g\'oya va muallif maqsadi so\'raladi. Reading Part 3 (sarlavhalar) va umumiy tezlik uchun.</p>' +
+    '<div class="card pad dr-start"><b>1. Darajani tanlang</b><div class="sr-lv">' + ['B1', 'B2', 'C1'].map(lvBtn).join('') + '</div>' +
+    '<b>Rejim</b><div class="row" style="gap:8px;margin:8px 0 4px;flex-wrap:wrap">' + SRM.map(function (m) { return '<button class="chip' + (m[0] === md ? ' on' : '') + '" data-sm="' + m[0] + '">' + m[2] + (m[3] ? ' <span class="muted small">' + m[3] + '</span>' : '') + '</button>'; }).join('') + '</div>' +
+    '<div style="margin-top:16px"><b>2. Matnni tanlang</b></div><div class="sr-grid">' + list.map(function (x, i) { var r = dn[x.id]; return '<button class="sr-t' + (r ? ' done' : '') + '" data-si="' + x.id + '"><b>' + (r ? '✓ ' : '') + (i + 1) + '</b><span class="small muted">' + (r ? r.s + '/3 · ' + r.w + ' wpm' : srWords(x.t) + ' so\'z') + '</span></button>'; }).join('') + '</div>' +
+    '<button class="btn" id="sr-go" style="margin-top:16px;padding:13px 22px">▶ Keyingi o\'qilmagan matn</button>' +
+    '<div class="demo" style="margin-top:14px">💡 <b>Strategiya:</b> har abzatsning birinchi va oxirgi gapini diqqat bilan o\'qing, misollar va raqamlarni tez o\'tkazib yuboring. Sarlavha <b>butun</b> matnga mos bo\'lishi kerak, bitta detalga emas.</div></div>');
+  $$('[data-sl]').forEach(function (b) { b.onclick = function () { store('mfa_speed_lv', b.getAttribute('data-sl')); renderSpeed(); }; });
+  $$('[data-sm]').forEach(function (b) { b.onclick = function () { store('mfa_speed_md', b.getAttribute('data-sm')); renderSpeed(); }; });
+  $$('[data-si]').forEach(function (b) { b.onclick = function () { srStart(b.getAttribute('data-si')); }; });
+  $('#sr-go').onclick = function () { var nx = list.filter(function (x) { return !dn[x.id]; })[0] || shuffleArr(list)[0]; srStart(nx.id); };
+}
+function srStart(id) {
+  var it = SPEED.filter(function (x) { return x.id === id; })[0]; if (!it) return;
+  var sec = SRT[it.l] + srAdd(), list = SPEED.filter(function (x) { return x.l === it.l; });
+  SR = { it: it, sec: sec, num: list.indexOf(it) + 1, used: 0, ans: [], qs: it.q.map(function (q) { var o = shuffleArr([q[0]].concat(q[1])); return { opts: o, right: q[0], why: q[2] }; }) };
+  var n = 3; shell('<div class="h1">⚡ ' + it.l + ' · Matn ' + SR.num + '</div><div class="sr-cd" id="sr-cd">3</div><p class="center muted">Tayyorlaning — matn ' + sec + ' soniya ko\'rinadi</p>');
+  SR.cd = setInterval(function () { n--; var c = $('#sr-cd'); if (!c) return clearInterval(SR.cd); if (n > 0) c.textContent = n; else { clearInterval(SR.cd); srRead(); } }, 800);
+}
+function srRead() {
+  var it = SR.it, left = SR.sec, t0 = Date.now();
+  shell('<div class="sr-top"><div class="row" style="justify-content:space-between;align-items:center;gap:12px"><div><div class="h1" style="margin:0">⚡ ' + it.l + ' · Matn ' + SR.num + '</div><div class="muted small">' + srWords(it.t) + ' so\'z · asosiy g\'oyani toping</div></div>' +
+    '<div class="row" style="gap:12px;align-items:center"><span class="sr-sec" id="sr-s">' + left + '</span><button class="btn" id="sr-fin" disabled title="10 soniyadan keyin">✓ O\'qib bo\'ldim</button><button class="btn ghost sm" id="sr-x">✕</button></div></div><div class="sr-bar" id="sr-b"><i id="sr-bi"></i></div></div>' +
+    '<div class="card pad sr-text" id="sr-txt">' + it.t.split('\n\n').map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>');
+  var txt = $('#sr-txt'); txt.oncopy = txt.oncontextmenu = function (e) { e.preventDefault(); };
+  var stop = function () { clearInterval(SR.tm); SR.used = Math.max(1, Math.min(SR.sec, Math.round((Date.now() - t0) / 1000))); txt.classList.add('gone'); $('#sr-s').textContent = '0'; setTimeout(srQs, 650); };
+  SR.tm = setInterval(function () {
+    if (!$('#sr-s')) return clearInterval(SR.tm);
+    left = SR.sec - Math.floor((Date.now() - t0) / 1000); if (left < 0) left = 0;
+    $('#sr-s').textContent = left; $('#sr-bi').style.width = (left / SR.sec * 100) + '%';
+    if (SR.sec - left >= 10) $('#sr-fin').disabled = false;
+    if (left <= 10) { $('#sr-s').classList.add('warn'); $('#sr-b').classList.add('warn'); }
+    if (left <= 0) stop();
+  }, 250);
+  $('#sr-fin').onclick = stop;
+  $('#sr-x').onclick = function () { clearInterval(SR.tm); SR = null; go('speed'); };
+}
+function srQs() {
+  if (!SR) return; var it = SR.it;
+  shell('<div class="h1">⚡ Matn yopildi — savollarga javob bering</div><p class="sub">Matnni qayta ko\'ra olmaysiz. Butun matnning g\'oyasini eslang.</p>' +
+    SR.qs.map(function (q, i) { return '<div class="card pad sr-q"><div class="muted small">' + (i + 1) + ' / 3</div><b style="font-size:17px">' + esc(SPQ[i]) + '</b><div class="eh-opts">' + q.opts.map(function (o, k) { return '<button class="opt" data-q="' + i + '" data-o="' + k + '">' + esc(o) + '</button>'; }).join('') + '</div><div id="sr-fb' + i + '"></div></div>'; }).join('') +
+    '<div class="row" style="justify-content:flex-end;max-width:760px"><button class="btn" id="sr-res" disabled>Natija →</button></div>');
+  $$('[data-o]').forEach(function (b) { b.onclick = function () {
+    var i = +b.getAttribute('data-q'), q = SR.qs[i]; if (SR.ans[i] != null) return;
+    var pick = q.opts[+b.getAttribute('data-o')], ok = pick === q.right; SR.ans[i] = ok;
+    $$('[data-q="' + i + '"]').forEach(function (x) { var o = q.opts[+x.getAttribute('data-o')]; x.classList.add(o === q.right ? 'right' : (x === b ? 'wrong' : 'dim')); });
+    $('#sr-fb' + i).innerHTML = '<div class="dr-fb ' + (ok ? 'ok' : 'bad') + '"><b>' + (ok ? '✓ To\'g\'ri!' : '✗ Noto\'g\'ri') + '</b><div class="small muted">💡 ' + esc(q.why) + '</div></div>';
+    if (SR.ans.filter(function (a) { return a != null; }).length === 3) $('#sr-res').disabled = false;
+  }; });
+  $('#sr-res').onclick = srEnd;
+}
+function srEnd() {
+  var it = SR.it, right = SR.ans.filter(Boolean).length, wpm = Math.min(450, Math.round(srWords(it.t) / SR.used * 60)), dn = srDone(), prev = dn[it.id];
+  var all = SPEED.map(function (x) { return dn[x.id] && dn[x.id].w; }).filter(Boolean), bestW = all.length ? Math.max.apply(null, all) : 0;
+  dn[it.id] = { s: Math.max(right, prev ? prev.s : 0), w: Math.max(wpm, prev ? prev.w : 0) }; store('mfa_speed', dn);
+  var band = wpm >= 250 ? ['🚀 Juda tez', 'C1 imtihoni uchun ajoyib tezlik.'] : wpm >= 180 ? ['⚡ Tez', 'Imtihon uchun yaxshi tezlik — aniqlikni saqlang.'] : wpm >= 120 ? ['🙂 O\'rtacha', 'Birinchi va oxirgi gaplarga tayanib, tezroq o\'qishga harakat qiling.'] : ['🐢 Sekin', 'Har so\'zni o\'qimang — kalit gaplarni qidiring.'];
+  var hl = esc(it.t).split('\n\n').map(function (p) { return '<p>' + p + '</p>'; }).join(''), kk = esc(it.k); if (it.k && hl.indexOf(kk) >= 0) hl = hl.replace(kk, '<span class="sr-hl">' + kk + '</span>');
+  var msg = wpm >= 350 && right < 3 ? 'Juda tez o\'tdingiz — tezlik yaxshi, lekin tushunish muhimroq. Biroz sekinroq o\'qing.' : right === 3 ? (SR.used < SR.sec * 0.7 ? 'Mukammal va tez! 🔥 Qiyin rejimni sinab ko\'ring.' : 'Mukammal! Asosiy g\'oyani to\'g\'ri tushundingiz.') : right === 2 ? 'Yaxshi! Bitta savolda chalg\'idingiz — izohni o\'qing.' : 'Matnning umumiy g\'oyasiga e\'tibor bering, detallarga emas.';
+  var list = SPEED.filter(function (x) { return x.l === it.l; }), nx = list.filter(function (x) { return !dn[x.id]; })[0];
+  shell('<div class="h1">⚡ Natija · ' + it.l + ' · Matn ' + SR.num + '</div><div class="card pad dr-sum"><div class="dr-big">' + right + '<span>/3</span></div><div><b>' + msg + '</b><div class="muted small" id="dr-xp">XP hisoblanmoqda…</div></div></div>' +
+    '<div class="sr-stats"><div class="card"><span class="muted small">O\'qish tezligi</span><b>' + wpm + (wpm >= 450 ? '+' : '') + '</b><span class="small">so\'z/daqiqa</span></div><div class="card"><span class="muted small">Sarflangan vaqt</span><b>' + SR.used + 's</b><span class="small">' + SR.sec + 's dan</span></div><div class="card"><span class="muted small">Daraja</span><b style="font-size:20px">' + band[0] + '</b><span class="small">' + (bestW && wpm > bestW ? '🏆 Yangi rekord!' : bestW ? 'Rekord: ' + bestW + ' wpm' : 'Birinchi natija') + '</span></div></div>' +
+    '<div class="muted small" style="max-width:760px;margin-top:8px">' + band[1] + '</div>' +
+    '<div class="grp-h"><b>Matn va kalit gap</b> <span class="muted small">— sarlavha: “' + esc(it.ti) + '”</span></div><div class="card pad sr-text" style="font-size:16px">' + hl + '</div>' +
+    '<div class="row" style="margin-top:16px;gap:10px;flex-wrap:wrap">' + (nx ? '<button class="btn" id="sr-nx">Keyingi matn →</button>' : '<div class="demo">🎉 ' + it.l + ' darajadagi 10 ta matnning hammasini o\'qidingiz!</div>') + '<button class="btn ghost" id="sr-re">↻ Qayta</button><button class="btn ghost" data-v2="speed">Ro\'yxat</button></div>');
+  if (nx) $('#sr-nx').onclick = function () { srStart(nx.id); };
+  $('#sr-re').onclick = function () { srStart(it.id); };
+  $$('[data-v2]').forEach(function (b) { b.onclick = function () { go(b.getAttribute('data-v2')); }; });
+  drillFinish('speed', right, 3, true); SR = null;
+}
+/* ---------------- Weekly league ---------------- */
+function renderLeague() {
+  loading('Liga yuklanmoqda…');
+  call('league', { studentId: S.student.id, code: S.code }).then(function (r) {
+    var skew = Date.now() - r.serverNow, left = r.endsAt + skew - Date.now(), dd = Math.floor(left / 864e5), hh = Math.floor(left % 864e5 / 36e5);
+    var lm = r.lastMove, moveTxt = lm && lm.w ? (lm.d > 0 ? '🎉 O\'tgan hafta <b>' + lm.rank + '-o\'rin</b> — siz <b>' + LGN[r.league] + '</b> ligaga ko\'tarildingiz!' : lm.d < 0 ? 'O\'tgan hafta siz ' + LGN[lm.from] + ' ligasidan tushdingiz. Bu hafta qaytib chiqing! 💪' : (lm.rank ? 'O\'tgan hafta ' + lm.rank + '-o\'rin — ligada qoldingiz.' : '')) : '';
+    var meIn = r.list.some(function (x) { return x.id === r.me.id; });
+    shell('<div class="h1">🏅 Haftalik liga</div>' +
+      '<div class="card pad lg-hero" style="--lc:' + LGC[r.league] + '"><div class="lg-ladder">' + r.leagues.map(function (n, i) { return '<div class="lg-step' + (i === r.league ? ' on' : i < r.league ? ' past' : '') + '" style="--lc:' + LGC[i] + '"><span class="lg-orb lg' + i + '">🏅</span><b>' + n + '</b></div>'; }).join('') + '</div>' +
+      '<div class="row" style="justify-content:space-between;margin-top:14px;flex-wrap:wrap;gap:10px"><div><div class="hx-k">Sizning ligangiz</div><b style="font-size:24px;font-family:var(--font-d)">' + esc(r.name) + '</b><div class="muted small">Bu hafta: <b>' + r.me.xp + ' XP</b>' + (r.me.rank ? ' · ' + r.me.rank + '-o\'rin / ' + r.total : ' · hali XP yo\'q') + '</div></div>' +
+      '<div style="text-align:right"><div class="hx-k">Hafta tugashiga</div><b style="font-size:22px;font-family:var(--font-m)">' + (dd > 0 ? dd + ' kun ' : '') + hh + ' soat</b><div class="muted small">Dushanba 00:00 da yangilanadi</div></div></div>' +
+      (moveTxt ? '<div class="lg-move">' + moveTxt + '</div>' : '') + '</div>' +
+      '<div class="two" style="margin-top:14px;align-items:start"><div class="card pad"><b>Reyting · ' + esc(r.name) + '</b>' +
+        (r.list.length ? '<ol class="lg-list">' + r.list.map(function (x, i) {
+          var zone = i < r.up ? ' up' : (r.down && i >= r.total - r.down ? ' down' : '');
+          return '<li class="' + (x.id === r.me.id ? 'me' : '') + zone + '"><span class="lg-rk">' + (i + 1) + '</span>' + avHtml(x.avatar, x.name) + '<span class="grow"><b>' + esc(x.name) + '</b> ' + lvBadge(x.level) + '</span><span class="lg-xp">' + x.xp + ' XP</span></li>' +
+            (r.up && i === r.up - 1 && r.total > r.up ? '<li class="lg-cut up">▲ Ko\'tarilish zonasi</li>' : '') + (r.down && i === r.total - r.down - 1 ? '<li class="lg-cut down">▼ Tushish zonasi</li>' : '');
+        }).join('') + '</ol>' : '<div class="muted" style="padding:20px 0">Bu hafta hali hech kim XP yig\'madi. Birinchi bo\'ling!</div>') +
+        (!meIn ? '<div class="demo" style="margin-top:10px">Reytingga chiqish uchun bu hafta kamida 1 XP yig\'ing.</div>' : '') + '</div>' +
+      '<div class="card pad"><b>XP qanday yig\'iladi?</b><ul class="lg-how">' +
+        '<li><span>⚔️ Battle g\'alaba (odamga qarshi)</span><b>+3</b></li><li><span>⚔️ Durrang / botga qarshi g\'alaba</span><b>+1</b></li><li><span>☀ Kunlik topshiriq</span><b>+2</b></li>' +
+        '<li><span>📝 Mock test</span><b>+3*</b></li><li><span>📘 Mashq</span><b>+1*</b></li><li><span>🎧 Diktant / 🔎 Xatoni top</span><b>+1…2*</b></li></ul>' +
+        '<div class="muted small">* Mock, mashq va drill\'lardan kuniga ko\'pi bilan 15 XP. Har dushanba har ligadagi eng yaxshi 20% yuqoriga ko\'tariladi, eng pastdagi 20% va faol bo\'lmaganlar pastga tushadi.</div>' +
+        '<div class="row" style="gap:8px;margin-top:12px"><button class="btn sm" data-v2="battle">⚔️ Battle</button><button class="btn ghost sm" data-v2="dict">🎧 Diktant</button><button class="btn ghost sm" data-v2="errs">🔎 Xatoni top</button></div></div></div>');
+    $$('[data-v2]').forEach(function (b) { b.onclick = function () { go(b.getAttribute('data-v2')); }; });
+  }).catch(function (e) { fail(e); go('home'); });
+}
+/* ---------------- Olympiad certificate (drawn on a canvas) ---------------- */
+function certModal(r, i) {
+  var row = r.rows[i], c = document.createElement('canvas'), W = 1600, H = 1130; c.width = W; c.height = H;
+  var x = c.getContext('2d'), name = row.name, date = new Date(r.startAt || Date.now());
+  var g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#0b0d1f'); g.addColorStop(0.55, '#1e1a4d'); g.addColorStop(1, '#3b0f4a'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  var rg = x.createRadialGradient(W * 0.15, 0, 0, W * 0.15, 0, 700); rg.addColorStop(0, 'rgba(124,92,255,.45)'); rg.addColorStop(1, 'rgba(124,92,255,0)'); x.fillStyle = rg; x.fillRect(0, 0, W, H);
+  var rg2 = x.createRadialGradient(W, H, 0, W, H, 700); rg2.addColorStop(0, 'rgba(34,211,238,.35)'); rg2.addColorStop(1, 'rgba(34,211,238,0)'); x.fillStyle = rg2; x.fillRect(0, 0, W, H);
+  x.strokeStyle = 'rgba(255,255,255,.25)'; x.lineWidth = 3; x.strokeRect(50, 50, W - 100, H - 100); x.strokeStyle = 'rgba(251,191,36,.7)'; x.lineWidth = 2; x.strokeRect(70, 70, W - 140, H - 140);
+  x.textAlign = 'center'; x.fillStyle = '#fbbf24'; x.font = '700 30px "JetBrains Mono", monospace'; x.fillText('MR. FRANK ACADEMY · MOCK OLIMPIADA', W / 2, 190);
+  x.fillStyle = '#fff'; x.font = '700 110px "Space Grotesk", "Plus Jakarta Sans", sans-serif'; x.fillText('SERTIFIKAT', W / 2, 330);
+  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = '400 34px Inter, sans-serif'; x.fillText('Ushbu sertifikat', W / 2, 420);
+  var ng = x.createLinearGradient(W / 2 - 500, 0, W / 2 + 500, 0); ng.addColorStop(0, '#a78bfa'); ng.addColorStop(0.5, '#f472b6'); ng.addColorStop(1, '#22d3ee'); x.fillStyle = ng;
+  var fs = 92; x.font = '700 ' + fs + 'px "Space Grotesk", sans-serif'; while (x.measureText(name).width > W - 260 && fs > 40) { fs -= 4; x.font = '700 ' + fs + 'px "Space Grotesk", sans-serif'; } x.fillText(name, W / 2, 540);
+  x.fillStyle = 'rgba(255,255,255,.75)'; x.font = '400 34px Inter, sans-serif'; x.fillText('«' + r.title + '» olimpiadasida muvaffaqiyatli qatnashgani uchun beriladi', W / 2, 620);
+  var medal = ['🥇', '🥈', '🥉'][i] || '🏅', boxes = [['O\'RIN', (i + 1) + ' / ' + r.rows.length], ['NATIJA', row.correct + ' / ' + row.total], ['BALL', row.score75 !== '' ? row.score75 + ' / 75' : Math.round(row.correct / Math.max(1, row.total) * 100) + '%']];
+  boxes.forEach(function (b, k) { var bx = W / 2 - 540 + k * 370, by = 690; x.fillStyle = 'rgba(255,255,255,.08)'; x.strokeStyle = 'rgba(255,255,255,.18)'; x.lineWidth = 2; x.beginPath(); if (x.roundRect) x.roundRect(bx, by, 340, 150, 24); else x.rect(bx, by, 340, 150); x.fill(); x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.6)'; x.font = '700 24px "JetBrains Mono", monospace'; x.fillText(b[0], bx + 170, by + 50); x.fillStyle = '#fff'; x.font = '700 54px "Space Grotesk", sans-serif'; x.fillText(b[1], bx + 170, by + 115); });
+  x.font = '90px serif'; x.fillText(medal, W / 2, 985);
+  x.fillStyle = 'rgba(255,255,255,.6)'; x.font = '400 28px Inter, sans-serif'; x.textAlign = 'left'; x.fillText(('0' + date.getDate()).slice(-2) + '.' + ('0' + (date.getMonth() + 1)).slice(-2) + '.' + date.getFullYear(), 130, 980);
+  x.textAlign = 'right'; x.fillText('Mr. Frank Academy', W - 130, 980);
+  var url = c.toDataURL('image/png'), fn = 'Sertifikat_' + name.replace(/[^\wА-Яа-яЁёʻʼ\s-]/g, '').replace(/\s+/g, '_') + '.png';
+  var m = modal('<h3>🎓 Sertifikat</h3><img src="' + url + '" alt="Sertifikat" style="width:100%;border-radius:14px;display:block"><div class="muted small" style="margin-top:8px">Agar yuklab olish ishlamasa — rasmni bosib turing (telefon) yoki o\'ng tugma → «Rasmni saqlash».</div><div class="row" style="justify-content:flex-end;margin-top:12px;gap:8px"><a class="btn" href="' + url + '" download="' + esc(fn) + '">⬇ Yuklab olish</a><button class="btn ghost" id="ct-x">Yopish</button></div>', true);
+  $('#ct-x', m).onclick = closeModal;
+}
+
 function renderCards() {
   loading('Kartochkalar yuklanmoqda…');
   call('cards', { studentId: S.student.id, code: S.code }).then(function (r) { CD = { r: r, q: r.due.slice(), i: 0, flip: false, res: [], mode: 'home' }; cdRender(); }).catch(function (e) { fail(e); go('home'); });
@@ -2745,6 +3398,7 @@ function adminLive() {
       '<label class="lbl">Mock</label><select class="input" id="lv-it">' + mocks.map(function (c) { return '<option value="' + esc(c.id) + '" data-min="' + (c.minutes || 60) + '">' + esc((SKILLS[c.skill] ? SKILLS[c.skill].t + ' · ' : '') + c.title) + '</option>'; }).join('') + '</select>' +
       '<div class="g2"><div><label class="lbl">Boshlanish vaqti</label><input class="input" type="datetime-local" id="lv-at" value="' + dtLocal(Date.now() + 15 * 60000) + '"></div><div><label class="lbl">Davomiyligi (daqiqa)</label><input class="input" type="number" id="lv-min" min="5" max="240" value="' + ((mocks[0] && mocks[0].minutes) || 60) + '"></div></div>' +
       '<label class="lbl">Guruhlar</label>' + gchips('lv-g') +
+      '<label class="row" style="gap:8px;margin-top:12px;cursor:pointer"><input type="checkbox" id="lv-ol"> <span><b>🏆 Mock Olimpiada</b> <span class="muted small">— hamma uchun ochiq (mehmonlar ham), qatnashchilarga sertifikat, natijalarni Telegramga yuborish</span></span></label>' +
       '<button class="btn" id="lv-go" style="margin-top:14px">Rejalashtirish</button><div class="muted small" style="margin-top:8px">Kod qo\'yilgan mock ham jonli rejimda kodsiz ochiladi. Har bir o\'quvchi faqat bir marta topshiradi.</div></div>' +
     '<div class="card pad"><b>🏟 Yangi guruhlar turniri</b><label class="lbl">Nomi</label><input class="input" id="tr-n" maxlength="80" placeholder="Masalan: Qish turniri">' +
       '<div class="g2"><div><label class="lbl">Boshlanishi</label><input class="input" type="datetime-local" id="tr-s" value="' + dtLocal(Date.now()) + '"></div><div><label class="lbl">Tugashi</label><input class="input" type="datetime-local" id="tr-e" value="' + dtLocal(Date.now() + 7 * 864e5) + '"></div></div>' +
@@ -2756,7 +3410,7 @@ function adminLive() {
   $('#lv-it').onchange = function () { var o = $('#lv-it').selectedOptions[0]; if (o) $('#lv-min').value = o.getAttribute('data-min'); };
   $('#lv-go').onclick = function () {
     var at = new Date($('#lv-at').value).getTime(); if (!at) return toast('Vaqtni tanlang', true);
-    call('adminLiveCreate', { pw: S.admin.pw, itemId: $('#lv-it').value, startAt: at, minutes: +$('#lv-min').value, groups: sel('lv-g') }).then(function () { toast('Jonli mock rejalashtirildi — o\'quvchilar bosh sahifasida ko\'rinadi'); adminLive(); }).catch(fail);
+    call('adminLiveCreate', { pw: S.admin.pw, itemId: $('#lv-it').value, startAt: at, minutes: +$('#lv-min').value, groups: sel('lv-g'), olymp: $('#lv-ol').checked }).then(function () { toast(($('#lv-ol') && $('#lv-ol').checked ? 'Olimpiada' : 'Jonli mock') + ' rejalashtirildi — bosh sahifada ko\'rinadi'); adminLive(); }).catch(fail);
   };
   $('#tr-go').onclick = function () {
     call('adminTourSave', { pw: S.admin.pw, name: $('#tr-n').value.trim(), startAt: new Date($('#tr-s').value).getTime(), endAt: new Date($('#tr-e').value).getTime(), groups: sel('tr-g') }).then(function () { toast('Turnir boshlandi'); adminLive(); }).catch(fail);
@@ -2765,8 +3419,9 @@ function adminLive() {
     var el = $('#lv-list'); if (!el) return; var now = Date.now();
     el.className = ''; el.innerHTML = r.list.length ? '<div class="card tw"><table class="t stack"><thead><tr><th>Mock</th><th>Vaqt</th><th>Guruhlar</th><th>Holat</th><th>Topshirdi</th><th></th></tr></thead><tbody>' + r.list.map(function (L) {
       var st = !L.active ? '<span class="badge">To\'xtatilgan</span>' : now < L.startAt ? '<span class="badge wait">Kutilmoqda</span>' : now < L.startAt + L.minutes * 60000 ? '<span class="badge bad">🔴 Jonli</span>' : now < L.endAt ? '<span class="badge wait">Kechikkanlar</span>' : '<span class="badge ok">Tugagan</span>';
-      return '<tr><td data-l="Mock"><b>' + esc(L.title) + '</b></td><td data-l="Vaqt" class="small">' + esc(fmtDate(new Date(L.startAt).toISOString())) + ' · ' + L.minutes + ' daq</td><td data-l="Guruhlar">' + esc(L.groups.join(', ') || 'Hammasi') + '</td><td data-l="Holat">' + st + '</td><td data-l="Topshirdi"><b>' + L.count + '</b></td><td><div class="row" style="gap:6px"><button class="btn ghost sm" data-lvr="' + L.id + '">🏆 Reyting</button>' + (L.active && now < L.endAt ? '<button class="btn ghost sm" data-lvx="' + L.id + '">To\'xtatish</button>' : '') + '</div></td></tr>'; }).join('') + '</tbody></table></div>' : '<div class="card pad muted">Hali jonli mock yo\'q.</div>';
+      return '<tr><td data-l="Mock"><b>' + (L.olymp ? '🏆 ' : '') + esc(L.title) + '</b>' + (L.olymp ? '<div class="muted small">Mock Olimpiada</div>' : '') + '</td><td data-l="Vaqt" class="small">' + esc(fmtDate(new Date(L.startAt).toISOString())) + ' · ' + L.minutes + ' daq</td><td data-l="Guruhlar">' + esc(L.olymp ? 'Hamma (mehmonlar ham)' : (L.groups.join(', ') || 'Hammasi')) + '</td><td data-l="Holat">' + st + '</td><td data-l="Topshirdi"><b>' + L.count + '</b></td><td><div class="row" style="gap:6px"><button class="btn ghost sm" data-lvr="' + L.id + '">🏆 Reyting</button>' + (L.count ? '<button class="btn ghost sm" data-lva="' + L.id + '">📣 Telegramga</button>' : '') + (L.active && now < L.endAt ? '<button class="btn ghost sm" data-lvx="' + L.id + '">To\'xtatish</button>' : '') + '</div></td></tr>'; }).join('') + '</tbody></table></div>' : '<div class="card pad muted">Hali jonli mock yo\'q.</div>';
     $$('[data-lvr]').forEach(function (b) { b.onclick = function () { adminLiveBoard(b.getAttribute('data-lvr')); }; });
+    $$('[data-lva]').forEach(function (b) { b.onclick = function () { confirmBox('Top-10 natija Telegramga yuborilsinmi?', 'Xabar bot orqali sizning chatingizga keladi — uni kanalga forward qilishingiz mumkin.', 'Yuborish').then(function (ok) { if (ok) call('adminLiveAnnounce', { pw: S.admin.pw, liveId: b.getAttribute('data-lva') }).then(function (r) { toast('Yuborildi: top-' + r.sent); }).catch(fail); }); }; });
     $$('[data-lvx]').forEach(function (b) { b.onclick = function () { confirmBox('Jonli mock to\'xtatilsinmi?', 'O\'quvchilar endi uni boshlay olmaydi.', 'To\'xtatish', true).then(function (ok) { if (ok) call('adminLiveStop', { pw: S.admin.pw, id: b.getAttribute('data-lvx') }).then(adminLive).catch(fail); }); }; });
   }).catch(function (e) { var el = $('#lv-list'); if (el) el.textContent = e.message; });
   call('adminTourList', { pw: S.admin.pw }).then(function (r) {
